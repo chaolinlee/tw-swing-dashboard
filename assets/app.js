@@ -132,8 +132,26 @@ function render(d) {
       delta: sgn(T.market.taiex_chg, 2), deltaVal: T.market.taiex_chg,
       sub: `成交 ${fmt(yi(T.market.turnover), 0)} 億`, series: days.map((k) => d.tw[k].market?.taiex),
     }),
-    manual("AI 權值股內外盤比、大單敲進", "盤中即時，請見看盤軟體"),
+    manual("AI 權值股內外盤比、大單敲進", "點下方觀察名單連結看即時資料"),
   ].join("");
+
+  // 盤中：觀察名單即時行情連結
+  const wi = d.watch_info || {};
+  const link = (href, text) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
+  const liveRow = ([code, name]) => {
+    const info = wi[code] || {};
+    const ySym = info.mkt === "上櫃" ? `${code}.TWO` : `${code}.TW`;
+    return `<tr><td>${name} <small>${code}</small></td><td>${info.mkt || "—"}</td>
+      <td class="num">${info.close != null ? fmt(info.close, 2) : "—"}</td>
+      <td>${link(`https://tw.stock.yahoo.com/quote/${ySym}`, "Yahoo")}</td>
+      <td>${link(`https://histock.tw/stock/${code}`, "HiStock")}</td>
+      <td>${link(`https://www.wantgoo.com/stock/${code}`, "玩股網")}</td>
+      <td>${link(`https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=${code}`, "Goodinfo")}</td></tr>`;
+  };
+  const wlist = d.config.watchlist;
+  $("#live-links").innerHTML = `<thead><tr><th>個股</th><th>市場</th><th>昨收</th><th colspan="4" style="text-align:left">即時行情</th></tr></thead><tbody>
+    <tr class="group"><td colspan="7">大型 AI 權值</td></tr>${wlist.large.map(liveRow).join("")}
+    <tr class="group"><td colspan="7">中小型 AI</td></tr>${wlist.small.map(liveRow).join("")}</tbody>`;
 
   // 三大法人
   const instCard = (key, label) => card({

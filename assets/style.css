@@ -78,3 +78,6 @@ tr.group td { background: var(--chip); font-weight: 600; text-align: left; }
   padding: 8px 0; border-radius: 8px; cursor: pointer; font: inherit; font-weight: 600; }
 .page-tabs button.on { background: var(--ink); color: var(--panel); border-color: var(--ink); }
 section[data-tab][hidden] { display: none; }
+#live-links td:nth-child(n+4) { text-align: left; }
+#live-links a { text-decoration: none; }
+#live-links a:hover { text-decoration: underline; }

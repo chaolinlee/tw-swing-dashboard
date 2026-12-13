@@ -550,6 +550,7 @@ def main():
         "tdcc": tdcc_hist,
         "tops": {k: {"buy": top(allst, px, k), "sell": top(allst, px, k, buy=False)} for k in ("f", "t", "d")},
         "etf": etf,
+        "watch_info": {c: {"mkt": allst.get(c, {}).get("mkt"), "close": px.get(c)} for c in WATCH},
         "signals": signals(today, prev, fut, pc, us, night, tw_days, latest_date),
     }
     if etf:
