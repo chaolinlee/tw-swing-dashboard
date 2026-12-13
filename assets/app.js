@@ -87,10 +87,6 @@ function render(d) {
   const n = d.night;
   $("#pre-open").innerHTML = [
     usCard("^SOX"), usCard("NVDA"), usCard("TSM"),
-    us["^TNX"] && card({
-      label: names["^TNX"], value: fmt(us["^TNX"].close, 3) + "%",
-      delta: `${sgn(us["^TNX"].chg * 100, 1)} bp`, deltaVal: us["^TNX"].chg, series: us["^TNX"].series,
-    }),
     n && card({
       label: `台指期夜盤（${n.month}）<span style="float:right">${n.date.slice(5)}</span>`,
       value: fmt(n.close), delta: `${sgn(n.chg)}（${sgn(n.pct, 2)}%）`, deltaVal: n.chg,
