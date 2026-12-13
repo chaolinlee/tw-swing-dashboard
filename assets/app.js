@@ -85,15 +85,15 @@ function render(d) {
     series: us[sym].series,
   });
   const n = d.night;
-  $("#pre-open").innerHTML = [
-    usCard("^DJI"), usCard("^IXIC"), usCard("^GSPC"),
-    usCard("^SOX"), usCard("NVDA"), usCard("TSM"),
+  const groups = d.config.us_groups.map(([title, syms]) =>
+    `<h3>${title}</h3><div class="cards">${syms.map((s) => usCard(s)).filter(Boolean).join("")}</div>`).join("");
+  $("#pre-open").innerHTML = groups + `<h3>台指期夜盤</h3><div class="cards">${[
     n && card({
       label: `台指期夜盤（${n.month}）<span style="float:right">${n.date.slice(5)}</span>`,
       value: fmt(n.close), delta: `${sgn(n.chg)}（${sgn(n.pct, 2)}%）`, deltaVal: n.chg,
       sub: `${n.date > d.tw_date ? "下一交易日夜盤" : `屬 ${n.date.slice(5)} 交易日（前一晚 15:00 開盤，已反映於日盤）`}｜量 ${fmt(n.volume)} 口`,
     }),
-  ].join("");
+  ].join("")}</div>`;
 
   // 美債殖利率（財政部官方）
   const ust = d.treasury;

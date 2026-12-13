@@ -14,8 +14,16 @@
   "us_symbols": [
     ["^DJI", "道瓊工業"], ["^IXIC", "那斯達克"], ["^GSPC", "S&P 500"],
     ["^SOX", "費城半導體"], ["NVDA", "NVIDIA"], ["TSM", "台積電 ADR"],
+    ["AMD", "AMD"], ["AVGO", "博通"], ["MU", "美光"], ["ASML", "艾司摩爾"],
+    ["AAPL", "蘋果"], ["MSFT", "微軟"], ["GOOGL", "Google"], ["AMZN", "亞馬遜"],
+    ["META", "Meta"], ["TSLA", "特斯拉"],
     ["TWD=X", "美元/新台幣"],
     ["GC=F", "黃金（美元/盎司）"], ["SI=F", "白銀（美元/盎司）"], ["BTC-USD", "比特幣（美元）"]
+  ],
+  "us_groups": [
+    ["指數", ["^DJI", "^IXIC", "^GSPC", "^SOX"]],
+    ["半導體與 AI 供應鏈", ["NVDA", "TSM", "AMD", "AVGO", "MU", "ASML"]],
+    ["科技巨頭", ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA"]]
   ],
   "treasury_tenors": [["1 Yr", "1 年"], ["2 Yr", "2 年"], ["10 Yr", "10 年"], ["20 Yr", "20 年"]]
 }
