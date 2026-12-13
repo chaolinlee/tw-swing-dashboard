@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短線波段每日檢核</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>短線波段每日檢核表</h1>
+    <p class="meta" id="meta">載入中…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="signals" class="panel">
+    <h2>今日訊號</h2>
+    <ul class="signals"></ul>
+    <p class="note">訊號依下方判讀規則自動產生，僅供檢核參考，不構成投資建議。</p>
+  </section>
+
+  <section class="panel">
+    <h2><span class="slot">開盤前</span>美股與夜盤</h2>
+    <div class="cards" id="pre-open"></div>
+    <p class="hint">確認開盤跳空方向：夜盤漲跌是否伴隨量能，外資期貨未平倉增減見「盤後 16:00」。</p>
+  </section>
+
+  <section class="panel">
+    <h2><span class="slot">盤中</span>匯率與資金</h2>
+    <div class="cards" id="intraday"></div>
+    <p class="hint">新台幣升值且權值股外盤主動買盤強，代表外資盤中偏多；若大單頻頻敲內盤則防主力出貨。
+      內外盤比、大單敲進屬盤中即時資料，請用看盤軟體：
+      <a href="https://www.wantgoo.com/" target="_blank" rel="noopener">玩股網</a>、
+      <a href="https://histock.tw/stock/2330" target="_blank" rel="noopener">HiStock</a>。</p>
+  </section>
+
+  <section class="panel">
+    <h2><span class="slot">盤後 15:00</span>三大法人現貨</h2>
+    <div class="cards" id="inst-cards"></div>
+    <h3>外資買賣超（近 20 日，億元）</h3>
+    <div id="foreign-bars" class="chart"></div>
+    <h3>觀察名單法人動向（張）</h3>
+    <div class="table-wrap"><table id="watch-table"></table></div>
+  </section>
+
+  <section class="panel">
+    <h2><span class="slot">盤後 16:00</span>期貨與選擇權</h2>
+    <div class="cards" id="deriv-cards"></div>
+    <p class="hint">現貨買超但期貨空單大增，代表外資偏避險，波段空間受限。</p>
+  </section>
+
+  <section class="panel">
+    <h2><span class="slot">晚間 20:00</span>總經與信用籌碼</h2>
+    <div class="cards" id="evening-cards"></div>
+    <h3>三大法人個股買賣超（依金額排序，億元）</h3>
+    <div class="tabs" id="inst-tabs">
+      <button data-k="f" class="on">外資</button><button data-k="t">投信</button><button data-k="d">自營商</button>
+    </div>
+    <div class="tops" id="tops"></div>
+
+    <h3>主動式 ETF 個股進出 <small id="etf-date"></small></h3>
+    <div class="tops" id="etf-tops"></div>
+    <div class="tops" id="etf-newexit"></div>
+    <details class="etf-list"><summary>各檔主動式 ETF 當日異動明細</summary><div class="table-wrap"><table id="etf-table"></table></div></details>
+    <p class="hint">股數變化已扣除申購買回造成的被動增減；金額以收盤價估算，非實際成交。資料彙整自各投信官網每日 PCF（經
+      <a href="https://nctuwanglin.github.io/active-etf/" target="_blank" rel="noopener">active-etf</a> 彙整）。</p>
+
+    <h3>觀察名單：借券賣出、千張大戶、主動 ETF 持有</h3>
+    <div class="table-wrap"><table id="chip-table"></table></div>
+    <p class="hint">主力分點買賣超需查券商分點：
+      <a href="https://bsr.twse.com.tw/bshtm/" target="_blank" rel="noopener">證交所買賣日報表</a>、
+      <a href="https://goodinfo.tw/tw/index.asp" target="_blank" rel="noopener">Goodinfo</a>、籌碼 K 線 App。
+      大盤融資維持率證交所未直接公布，可在
+      <a href="https://www.macromicro.me/" target="_blank" rel="noopener">財經 M 平方</a>搜尋「融資維持率」。</p>
+  </section>
+
+  <section class="panel guide">
+    <h2>四大籌碼指標判讀</h2>
+    <details open>
+      <summary>A. 三大法人分工</summary>
+      <ul>
+        <li><b>外資</b>：決定台積電、鴻海、廣達等大型 AI 權值股的波段趨勢。需連續 3 日以上買超，避免一日行情。</li>
+        <li><b>投信</b>：作帳與認養的中小型電子股（散熱、CPO、PCB、先進封裝設備）爆發力最強；連續買超且持股比例剛拉升時勝率較高。</li>
+        <li><b>自營商避險</b>：權證避險大買代表短線追價意願強；由大買轉大賣時常是急跌加速器。</li>
+      </ul>
+    </details>
+    <details>
+      <summary>B. 外資期現貨同步性與選擇權</summary>
+      <ul>
+        <li>外資現貨買超＋台指期淨空單減少（或淨多單增加）：最健康的波段起漲訊號。</li>
+        <li>P/C 未平倉比 &gt; 100%：莊家偏多、下檔有撐；快速跌破 100% 且外資期貨空單擴大，短線應減碼。</li>
+      </ul>
+    </details>
+    <details>
+      <summary>C. 散戶與空方籌碼</summary>
+      <ul>
+        <li>高檔震盪時融資單日暴增、三大法人轉賣：籌碼移轉到散戶，波段易見高。</li>
+        <li>大盤融資維持率降至 145%～150% 以下：常出現斷頭後急彈。</li>
+        <li>股價站上月線並突破前高，借券賣出餘額仍高：容易引發軋空。</li>
+      </ul>
+    </details>
+    <details>
+      <summary>D. 個股主力籌碼集中度</summary>
+      <ul>
+        <li>近 5 日主力買賣超占成交量 10% 以上，且買超家數明顯少於賣超家數，代表特定大戶吸籌。</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  資料來源：臺灣證券交易所、證券櫃檯買賣中心、臺灣期貨交易所、集保結算所、Yahoo Finance、FRED。
+  每個交易日由 GitHub Actions 自動更新。
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

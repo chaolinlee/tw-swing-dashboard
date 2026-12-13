@@ -1,0 +1,35 @@
+name: 更新每日資料
+
+on:
+  schedule:
+    # GitHub cron 為 UTC；括號內為台北時間
+    - cron: "30 23 * * 0-4"   # (週一~五 07:30) 美股收盤、台指期夜盤
+    - cron: "45 7 * * 1-5"    # (週一~五 15:45) 三大法人現貨、期貨未平倉、P/C
+    - cron: "45 14 * * 1-5"   # (週一~五 22:45) 融資融券、借券賣出（證交所 22:30 第二次更新）、主動 ETF
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/fetch.py
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git push
