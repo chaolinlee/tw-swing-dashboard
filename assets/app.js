@@ -98,6 +98,24 @@ function render(d) {
     }),
   ].join("");
 
+  // 美債殖利率（財政部官方）
+  const ust = d.treasury;
+  if (ust) {
+    $("#ust-date").textContent = `（美國財政部，${ust.date}）`;
+    const tenorName = Object.fromEntries(d.config.treasury_tenors);
+    const cards = Object.entries(ust.tenors).map(([k, t]) => card({
+      label: `${tenorName[k]}期`, value: fmt(t.value, 2) + "%",
+      delta: t.chg_bp != null ? `${sgn(t.chg_bp, 1)} bp` : null, deltaVal: t.chg_bp, series: t.series,
+    }));
+    if (ust.spread_10_2) cards.push(card({
+      label: "10 年 − 2 年利差", value: sgn(ust.spread_10_2.value, 1) + " bp",
+      sub: ust.spread_10_2.value < 0 ? "殖利率曲線倒掛" : "殖利率曲線正斜率｜虛線＝0",
+      series: ust.spread_10_2.series, baseline: 0,
+    }));
+    $("#ust").innerHTML = cards.join("");
+  }
+  $("#assets").innerHTML = [usCard("GC=F", 1), usCard("SI=F", 2), usCard("BTC-USD", 0)].join("");
+
   // 盤中
   const twd = us["TWD=X"];
   $("#intraday").innerHTML = [

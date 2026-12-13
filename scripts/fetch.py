@@ -250,6 +250,31 @@ def fred(ids):
     return out
 
 
+def treasury(now):
+    """美國財政部官方每日殖利率曲線（美東收盤後公布）。"""
+    years = [now.year - 1, now.year] if now.month == 1 else [now.year]
+    rows = []
+    for y in years:
+        r = S.get("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                  f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}", timeout=60)
+        r.raise_for_status()
+        rows += list(csv.DictReader(io.StringIO(r.text)))
+    rows.sort(key=lambda r: datetime.strptime(r["Date"], "%m/%d/%Y"))
+    rows = rows[-22:]  # 約一個月
+    out = {"date": datetime.strptime(rows[-1]["Date"], "%m/%d/%Y").strftime("%Y-%m-%d"), "tenors": {}}
+    for col, _ in CONFIG["treasury_tenors"]:
+        series = [num(r.get(col)) for r in rows]
+        last, prev = series[-1], series[-2]
+        out["tenors"][col] = {"value": last, "chg_bp": round((last - prev) * 100, 1) if None not in (last, prev) else None,
+                              "series": series}
+    t = out["tenors"]
+    if "10 Yr" in t and "2 Yr" in t:
+        out["spread_10_2"] = {"series": [None if None in (a, b) else round((a - b) * 100, 1)
+                                         for a, b in zip(t["10 Yr"]["series"], t["2 Yr"]["series"])]}
+        out["spread_10_2"]["value"] = out["spread_10_2"]["series"][-1]
+    return out
+
+
 def macro():
     s = fred(["CPIAUCSL", "CPILFESL", "PAYEMS", "UNRATE"])
 
@@ -493,6 +518,11 @@ def main():
         if q:
             us[sym] = q
     try:
+        ust = treasury(now)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 美國財政部殖利率失敗：{e}")
+        ust = hist.get("treasury")
+    try:
         mac = macro()
     except Exception as e:  # noqa: BLE001
         print(f"  ! FRED 失敗：{e}")
@@ -512,6 +542,7 @@ def main():
         "config": CONFIG,
         "us": us,
         "macro": mac,
+        "treasury": ust,
         "night": night,
         "tw": tw_days,
         "futures": fut,
@@ -528,7 +559,7 @@ def main():
                 latest["signals"].append({"level": "bull" if s["lots"] > 0 else "bear",
                                           "text": f"主動式 ETF 共識{side} {s['name']}({s['code']})：{n} 檔、{s['lots']:+,} 張"})
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
-    hist_path.write_text(json.dumps({"tw": tw_days, "closed": sorted(closed)[-60:], "tdcc": tdcc_hist, "macro": mac},
+    hist_path.write_text(json.dumps({"tw": tw_days, "closed": sorted(closed)[-60:], "tdcc": tdcc_hist, "macro": mac, "treasury": ust},
                                     ensure_ascii=False), encoding="utf-8")
     print(f"完成：台股 {latest_date}，訊號 {len(latest['signals'])} 則")
 
