@@ -86,6 +86,7 @@ function render(d) {
   });
   const n = d.night;
   $("#pre-open").innerHTML = [
+    usCard("^DJI"), usCard("^IXIC"), usCard("^GSPC"),
     usCard("^SOX"), usCard("NVDA"), usCard("TSM"),
     n && card({
       label: `台指期夜盤（${n.month}）<span style="float:right">${n.date.slice(5)}</span>`,
