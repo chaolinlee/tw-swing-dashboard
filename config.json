@@ -17,13 +17,15 @@
     ["AMD", "AMD"], ["AVGO", "博通"], ["MU", "美光"], ["ASML", "艾司摩爾"], ["ARM", "ARM"],
     ["AAPL", "蘋果"], ["MSFT", "微軟"], ["GOOGL", "Google"], ["AMZN", "亞馬遜"],
     ["META", "Meta"], ["TSLA", "特斯拉"], ["PLTR", "Palantir"], ["ORCL", "甲骨文"], ["SMCI", "美超微"],
+    ["SPCX", "SpaceX"], ["005930.KS", "三星電子（韓元）"], ["000660.KS", "SK 海力士（韓元）"],
     ["TWD=X", "美元/新台幣"],
     ["GC=F", "黃金（美元/盎司）"], ["SI=F", "白銀（美元/盎司）"], ["BTC-USD", "比特幣（美元）"]
   ],
   "us_groups": [
     ["指數", ["^DJI", "^IXIC", "^GSPC", "^SOX"]],
     ["半導體與 AI 供應鏈", ["NVDA", "TSM", "AMD", "AVGO", "MU", "ASML", "ARM", "SMCI"]],
-    ["科技巨頭與 AI 軟體", ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "PLTR", "ORCL"]]
+    ["韓國記憶體", ["005930.KS", "000660.KS"]],
+    ["科技巨頭與成長股", ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "PLTR", "ORCL", "SPCX"]]
   ],
   "treasury_tenors": [["1 Yr", "1 年"], ["2 Yr", "2 年"], ["10 Yr", "10 年"], ["20 Yr", "20 年"]]
 }

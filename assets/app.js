@@ -78,7 +78,7 @@ function render(d) {
 
   // 開盤前
   const us = d.us, names = Object.fromEntries(d.config.us_symbols);
-  const usCard = (sym, digits = 2, unit = "") => us[sym] && card({
+  const usCard = (sym, digits = sym.endsWith(".KS") ? 0 : 2, unit = "") => us[sym] && card({
     label: `${names[sym]}<span style="float:right">${us[sym].date.slice(5)}</span>`,
     value: fmt(us[sym].close, digits) + unit,
     delta: `${sgn(us[sym].chg, digits)}（${sgn(us[sym].pct, 2)}%）`, deltaVal: us[sym].chg,

@@ -6,7 +6,7 @@
 
 | 時間點 | 指標 | 來源 |
 |---|---|---|
-| 開盤前 | 道瓊、那斯達克、S&P 500、費半；NVDA、TSM、AMD、AVGO、MU、ASML、ARM、SMCI；AAPL、MSFT、GOOGL、AMZN、META、TSLA、PLTR、ORCL | Yahoo Finance |
+| 開盤前 | 道瓊、那斯達克、S&P 500、費半；NVDA、TSM、AMD、AVGO、MU、ASML、ARM、SMCI；AAPL、MSFT、GOOGL、AMZN、META、TSLA、PLTR、ORCL、SPCX；三星、SK 海力士 | Yahoo Finance |
 | 開盤前 | 台指期夜盤（近月） | 期交所 |
 | 開盤前 | 美債 1／2／10／20 年殖利率、10 年−2 年利差 | 美國財政部官方每日殖利率曲線 |
 | 開盤前 | 黃金、白銀、比特幣 | Yahoo Finance |
