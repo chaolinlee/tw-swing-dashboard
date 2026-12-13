@@ -21,7 +21,11 @@
     <p class="note">訊號依下方判讀規則自動產生，僅供檢核參考，不構成投資建議。</p>
   </section>
 
-  <section class="panel">
+  <nav class="page-tabs" id="page-tabs">
+    <button data-tab="pre">開盤前</button><button data-tab="intra">盤中</button><button data-tab="post">盤後</button>
+  </nav>
+
+  <section class="panel" data-tab="pre">
     <h2><span class="slot">開盤前</span>美股與夜盤</h2>
     <div id="pre-open"></div>
     <h3>美債殖利率 <small id="ust-date"></small></h3>
@@ -31,7 +35,7 @@
     <p class="hint">確認開盤跳空方向：夜盤漲跌是否伴隨量能，外資期貨未平倉增減見「盤後 16:00」。</p>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-tab="intra">
     <h2><span class="slot">盤中</span>匯率與資金</h2>
     <div class="cards" id="intraday"></div>
     <p class="hint">新台幣升值且權值股外盤主動買盤強，代表外資盤中偏多；若大單頻頻敲內盤則防主力出貨。
@@ -40,7 +44,7 @@
       <a href="https://histock.tw/stock/2330" target="_blank" rel="noopener">HiStock</a>。</p>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-tab="post">
     <h2><span class="slot">盤後 15:00</span>三大法人現貨</h2>
     <div class="cards" id="inst-cards"></div>
     <h3>外資買賣超（近 20 日，億元）</h3>
@@ -49,13 +53,13 @@
     <div class="table-wrap"><table id="watch-table"></table></div>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-tab="post">
     <h2><span class="slot">盤後 16:00</span>期貨與選擇權</h2>
     <div class="cards" id="deriv-cards"></div>
     <p class="hint">現貨買超但期貨空單大增，代表外資偏避險，波段空間受限。</p>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-tab="post">
     <h2><span class="slot">晚間 20:00</span>總經與信用籌碼</h2>
     <div class="cards" id="evening-cards"></div>
     <h3>三大法人個股買賣超（依金額排序，億元）</h3>

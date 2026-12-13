@@ -261,3 +261,23 @@ fetch("data/latest.json", { cache: "no-store" })
   .then((r) => r.json())
   .then(render)
   .catch((e) => { $("#meta").textContent = "資料載入失敗：" + e.message; });
+
+// 頁籤：網址 #pre/#intra/#post 優先，否則依台北時間自動選
+function defaultTab() {
+  const t = new Date(Date.now() + 8 * 3600e3); // 台北時間
+  const day = t.getUTCDay(), mins = t.getUTCHours() * 60 + t.getUTCMinutes();
+  if (day === 0 || day === 6) return "pre";
+  if (mins < 9 * 60) return "pre";
+  if (mins <= 13 * 60 + 30) return "intra";
+  return "post";
+}
+function showTab(tab) {
+  document.querySelectorAll("section[data-tab]").forEach((s) => (s.hidden = s.dataset.tab !== tab));
+  document.querySelectorAll("#page-tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab));
+}
+document.querySelectorAll("#page-tabs button").forEach((b) => (b.onclick = () => {
+  history.replaceState(null, "", "#" + b.dataset.tab);
+  showTab(b.dataset.tab);
+}));
+const hashTab = location.hash.slice(1);
+showTab(["pre", "intra", "post"].includes(hashTab) ? hashTab : defaultTab());

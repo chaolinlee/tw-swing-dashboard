@@ -70,3 +70,11 @@ tr.group td { background: var(--chip); font-weight: 600; text-align: left; }
 .guide ul { margin: 4px 0 10px; padding-left: 20px; }
 .foot { color: var(--muted); font-size: 12px; padding-bottom: 30px; }
 @media (max-width: 560px) { .panel { padding: 14px; } .card .value { font-size: 19px; } }
+
+/* 頁籤：開盤前／盤中／盤後 */
+.page-tabs { position: sticky; top: 0; z-index: 10; display: flex; gap: 6px; padding: 10px 0; margin-bottom: 8px;
+  background: var(--bg); border-bottom: 1px solid var(--line); }
+.page-tabs button { flex: 1; max-width: 160px; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  padding: 8px 0; border-radius: 8px; cursor: pointer; font: inherit; font-weight: 600; }
+.page-tabs button.on { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+section[data-tab][hidden] { display: none; }
