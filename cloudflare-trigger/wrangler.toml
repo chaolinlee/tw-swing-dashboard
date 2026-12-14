@@ -1,0 +1,12 @@
+name = "tw-swing-trigger"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+# Cloudflare cron 為 UTC；括號內為台北時間。GitHub 原排程保留當備援。
+[triggers]
+crons = [
+  "30 23 * * SUN-THU",  # (週一~五 07:30) 美股收盤、台指期夜盤
+  "45 7 * * MON-FRI",   # (週一~五 15:45) 三大法人、期貨未平倉、P/C
+  "45 14 * * MON-FRI",  # (週一~五 22:45) 融資融券、借券賣出、主動 ETF
+]

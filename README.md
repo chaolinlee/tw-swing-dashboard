@@ -51,3 +51,14 @@ python -m http.server 8000   # 開 http://localhost:8000
 3. Actions 頁籤可手動執行「更新每日資料」。排程（台北時間）：週一至五 07:30、15:45、22:45。
 
 本頁僅為資訊整理，不構成投資建議。
+
+## 準時觸發（Cloudflare Worker）
+
+GitHub 自己的排程常延遲數小時或直接跳過，所以用 `cloudflare-trigger/` 這支 Cloudflare Worker 準時呼叫「更新每日資料」；GitHub 原排程保留當備援。
+
+設定一次即可：
+1. GitHub → Settings → Developer settings → Fine-grained tokens → 建立 token，Repository access 只選本 repo，Permissions → Actions 設為 Read and write。
+2. 在 `cloudflare-trigger/` 執行 `wrangler secret put GITHUB_TOKEN`，貼上 token。
+3. `wrangler deploy`。
+
+token 到期前要重做步驟 1、2。
