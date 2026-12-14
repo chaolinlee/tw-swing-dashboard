@@ -48,7 +48,7 @@ python -m http.server 8000   # 開 http://localhost:8000
 
 1. 推到 GitHub。
 2. Settings → Pages → Source 選 `Deploy from a branch`，分支 `main`、資料夾 `/ (root)`。
-3. Actions 頁籤可手動執行「更新每日資料」。排程（台北時間）：週一至五 07:30、15:45、22:45。
+3. Actions 頁籤可手動執行「更新每日資料」。排程（台北時間）：週一至五 07:30、15:45、22:45，各時段後另有兩次備援補跑。
 
 本頁僅為資訊整理，不構成投資建議。
 
