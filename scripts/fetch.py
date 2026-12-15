@@ -48,8 +48,16 @@ def get_json(url, pause=2.0, **kw):
 
 
 def taifex_csv(path, data):
-    r = S.post(f"https://www.taifex.com.tw/cht/3/{path}", data=data, timeout=30)
-    r.raise_for_status()
+    for attempt in range(3):  # 期交所偶爾逾時
+        try:
+            r = S.post(f"https://www.taifex.com.tw/cht/3/{path}", data=data, timeout=60)
+            r.raise_for_status()
+            break
+        except requests.RequestException as e:
+            if attempt == 2:
+                raise
+            print(f"  ! 期交所 {path} ({e}), retry {attempt + 1}")
+            time.sleep(10)
     text = r.content.decode("big5", errors="ignore")
     return list(csv.DictReader(io.StringIO(text)))
 
@@ -480,6 +488,11 @@ def main():
                     rec = None
                     if d < now.date():
                         closed.add(key)
+                except RuntimeError as e:  # 證交所連線失敗：沿用已存的那天資料
+                    print(f"  ! {e}")
+                    rec = None
+                    if key in tw_days:
+                        have += 1
                 if rec:
                     latest_full = latest_full or rec
                     tw_days[key] = {k: v for k, v in rec.items() if k != "all_stocks"}
@@ -496,11 +509,22 @@ def main():
 
     print("期貨／選擇權")
     start, end = datetime.fromisoformat(keep[0]), datetime.fromisoformat(latest_date)
-    fut = futures_inst(start, end)  # 結束日不可晚於最近交易日，否則期交所回錯誤頁
-    pc = pc_ratio(start, end)
+    # 單一來源失敗時沿用上次的資料，不讓整次更新失敗
+    prev_path = DATA / "latest.json"
+    last_out = json.loads(prev_path.read_text(encoding="utf-8")) if prev_path.exists() else {}
+
+    def safe(name, fn, fallback):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {name} 失敗，沿用上次資料：{e}")
+            return fallback
+
+    fut = safe("期貨法人", lambda: futures_inst(start, end), last_out.get("futures", {}))  # 結束日不可晚於最近交易日
+    pc = safe("P/C ratio", lambda: pc_ratio(start, end), last_out.get("pc", {}))
     if not fut or not pc:
         print(f"  ! 期交所資料為空：futures={len(fut)} pc={len(pc)}")
-    night = night_session(now - timedelta(days=7), now + timedelta(days=4))
+    night = safe("夜盤", lambda: night_session(now - timedelta(days=7), now + timedelta(days=4)), last_out.get("night"))
 
     print("集保千張大戶")
     try:
@@ -529,13 +553,9 @@ def main():
         mac = hist.get("macro")
 
     print("收盤價與主動式 ETF")
-    allst = latest_full["all_stocks"]
-    px = closes(datetime.fromisoformat(latest_date))
-    try:
-        etf = active_etfs(px)
-    except Exception as e:  # noqa: BLE001
-        print(f"  ! 主動式 ETF 失敗：{e}")
-        etf = None
+    allst = latest_full["all_stocks"] if latest_full else {}
+    px = safe("收盤價", lambda: closes(datetime.fromisoformat(latest_date)), {})
+    etf = safe("主動式 ETF", lambda: active_etfs(px), last_out.get("etf"))
     latest = {
         "generated_at": now.isoformat(timespec="minutes"),
         "tw_date": latest_date,
@@ -548,9 +568,11 @@ def main():
         "futures": fut,
         "pc": pc,
         "tdcc": tdcc_hist,
-        "tops": {k: {"buy": top(allst, px, k), "sell": top(allst, px, k, buy=False)} for k in ("f", "t", "d")},
+        "tops": ({k: {"buy": top(allst, px, k), "sell": top(allst, px, k, buy=False)} for k in ("f", "t", "d")}
+                 if allst else last_out.get("tops")),
         "etf": etf,
-        "watch_info": {c: {"mkt": allst.get(c, {}).get("mkt"), "close": px.get(c)} for c in WATCH},
+        "watch_info": ({c: {"mkt": allst.get(c, {}).get("mkt"), "close": px.get(c)} for c in WATCH}
+                       if allst else last_out.get("watch_info")),
         "signals": signals(today, prev, fut, pc, us, night, tw_days, latest_date),
     }
     if etf:

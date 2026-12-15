@@ -2,6 +2,8 @@ name = "tw-swing-trigger"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 workers_dev = false
+# 保留在 Cloudflare 網頁上設定的變數，部署時不要清掉
+keep_vars = true
 
 # Cloudflare cron 為 UTC；括號內為台北時間。GitHub 原排程保留當備援。
 [triggers]
