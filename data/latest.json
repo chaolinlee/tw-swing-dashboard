@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:45+08:00",
+ "generated_at": "2026-12-17T02:23+08:00",
  "tw_date": "2026-12-16",
  "config": {
   "history_days": 20,
@@ -276,9 +276,9 @@
  "us": {
   "^DJI": {
    "date": "2026-12-16",
-   "close": 47733.7695,
-   "chg": 20.2578,
-   "pct": 0.04,
+   "close": 47845.4883,
+   "chg": 131.9766,
+   "pct": 0.28,
    "series": [
     51608.1719,
     50759.4219,
@@ -301,14 +301,14 @@
     48993.8789,
     48499.5508,
     47713.5117,
-    47733.7695
+    47845.4883
    ]
   },
   "^IXIC": {
    "date": "2026-12-16",
-   "close": 23309.4805,
-   "chg": 203.0508,
-   "pct": 0.88,
+   "close": 23286.3203,
+   "chg": 179.8906,
+   "pct": 0.78,
    "series": [
     24509.7598,
     24328.3809,
@@ -331,14 +331,14 @@
     23587.9609,
     23308.75,
     23106.4297,
-    23309.4805
+    23286.3203
    ]
   },
   "^GSPC": {
    "date": "2026-12-16",
-   "close": 6925.1099,
-   "chg": 31.6499,
-   "pct": 0.46,
+   "close": 6938.0298,
+   "chg": 44.5698,
+   "pct": 0.65,
    "series": [
     7416.5898,
     7340.5298,
@@ -361,14 +361,14 @@
     7066.1699,
     6984.5801,
     6893.46,
-    6925.1099
+    6938.0298
    ]
   },
   "^SOX": {
    "date": "2026-12-16",
-   "close": 9215.9561,
-   "chg": 375.7656,
-   "pct": 4.25,
+   "close": 9197.6611,
+   "chg": 357.4707,
+   "pct": 4.04,
    "series": [
     9610.6504,
     9642.8799,
@@ -391,14 +391,14 @@
     9167.8398,
     8886.0801,
     8840.1904,
-    9215.9561
+    9197.6611
    ]
   },
   "NVDA": {
    "date": "2026-12-16",
-   "close": 122.58,
-   "chg": 3.36,
-   "pct": 2.82,
+   "close": 120.315,
+   "chg": 1.095,
+   "pct": 0.92,
    "series": [
     156.14,
     155.46,
@@ -421,14 +421,14 @@
     127.53,
     123.62,
     119.22,
-    122.58
+    120.315
    ]
   },
   "TSM": {
    "date": "2026-12-16",
-   "close": 329.18,
-   "chg": 11.77,
-   "pct": 3.71,
+   "close": 328.92,
+   "chg": 11.51,
+   "pct": 3.63,
    "series": [
     373.45,
     359.69,
@@ -451,14 +451,14 @@
     330.97,
     323.2,
     317.41,
-    329.18
+    328.92
    ]
   },
   "AMD": {
    "date": "2026-12-16",
-   "close": 434.42,
-   "chg": 18.63,
-   "pct": 4.48,
+   "close": 441.43,
+   "chg": 25.64,
+   "pct": 6.17,
    "series": [
     504.28,
     503.41,
@@ -481,14 +481,14 @@
     420.28,
     408.5,
     415.79,
-    434.42
+    441.43
    ]
   },
   "AVGO": {
    "date": "2026-12-16",
-   "close": 359.81,
-   "chg": 9.86,
-   "pct": 2.82,
+   "close": 357.325,
+   "chg": 7.375,
+   "pct": 2.11,
    "series": [
     333.4,
     341.6,
@@ -511,14 +511,14 @@
     350.8,
     348.12,
     349.95,
-    359.81
+    357.325
    ]
   },
   "MU": {
    "date": "2026-12-16",
-   "close": 783.865,
-   "chg": 40.605,
-   "pct": 5.46,
+   "close": 785.59,
+   "chg": 42.33,
+   "pct": 5.7,
    "series": [
     719.02,
     712.42,
@@ -541,14 +541,14 @@
     756.75,
     739.65,
     743.26,
-    783.865
+    785.59
    ]
   },
   "ASML": {
    "date": "2026-12-16",
-   "close": 1332.0601,
-   "chg": 60.0701,
-   "pct": 4.72,
+   "close": 1318.395,
+   "chg": 46.405,
+   "pct": 3.65,
    "series": [
     1406.79,
     1383.11,
@@ -571,14 +571,14 @@
     1313.11,
     1271.5699,
     1271.99,
-    1332.0601
+    1318.395
    ]
   },
   "ARM": {
    "date": "2026-12-16",
-   "close": 167.645,
-   "chg": 11.205,
-   "pct": 7.16,
+   "close": 166.11,
+   "chg": 9.67,
+   "pct": 6.18,
    "series": [
     175.05,
     183.39,
@@ -601,14 +601,14 @@
     156.95,
     151.9,
     156.44,
-    167.645
+    166.11
    ]
   },
   "INTC": {
    "date": "2026-12-16",
-   "close": 53.385,
-   "chg": 2.065,
-   "pct": 4.02,
+   "close": 52.2595,
+   "chg": 0.9395,
+   "pct": 1.83,
    "series": [
     55.47,
     55.17,
@@ -631,14 +631,14 @@
     54.65,
     51.86,
     51.32,
-    53.385
+    52.2595
    ]
   },
   "QCOM": {
    "date": "2026-12-16",
-   "close": 150.56,
-   "chg": 4.58,
-   "pct": 3.14,
+   "close": 154.01,
+   "chg": 8.03,
+   "pct": 5.5,
    "series": [
     168.52,
     166.67,
@@ -661,14 +661,14 @@
     155.65,
     148.35,
     145.98,
-    150.56
+    154.01
    ]
   },
   "AAPL": {
    "date": "2026-12-16",
-   "close": 325.2108,
-   "chg": -2.4692,
-   "pct": -0.75,
+   "close": 326.61,
+   "chg": -1.07,
+   "pct": -0.33,
    "series": [
     352.78,
     351.91,
@@ -691,14 +691,14 @@
     338.65,
     332.67,
     327.68,
-    325.2108
+    326.61
    ]
   },
   "MSFT": {
    "date": "2026-12-16",
-   "close": 422.965,
-   "chg": 0.685,
-   "pct": 0.16,
+   "close": 423.84,
+   "chg": 1.56,
+   "pct": 0.37,
    "series": [
     517.99,
     506.24,
@@ -721,14 +721,14 @@
     439.91,
     428.19,
     422.28,
-    422.965
+    423.84
    ]
   },
   "GOOGL": {
    "date": "2026-12-16",
-   "close": 261.79,
-   "chg": -0.78,
-   "pct": -0.3,
+   "close": 263.495,
+   "chg": 0.925,
+   "pct": 0.35,
    "series": [
     283.72,
     280.2,
@@ -751,14 +751,14 @@
     268.85,
     266.59,
     262.57,
-    261.79
+    263.495
    ]
   },
   "AMZN": {
    "date": "2026-12-16",
-   "close": 247.78,
-   "chg": -3.09,
-   "pct": -1.23,
+   "close": 248.555,
+   "chg": -2.315,
+   "pct": -0.92,
    "series": [
     257.75,
     257.89,
@@ -781,14 +781,14 @@
     252.39,
     253.28,
     250.87,
-    247.78
+    248.555
    ]
   },
   "META": {
    "date": "2026-12-16",
-   "close": 670.02,
-   "chg": 12.3,
-   "pct": 1.87,
+   "close": 665.77,
+   "chg": 8.05,
+   "pct": 1.22,
    "series": [
     626.41,
     618.87,
@@ -811,14 +811,14 @@
     687.34,
     659.14,
     657.72,
-    670.02
+    665.77
    ]
   },
   "TSLA": {
    "date": "2026-12-16",
-   "close": 365.99,
-   "chg": -0.19,
-   "pct": -0.05,
+   "close": 363.185,
+   "chg": -2.995,
+   "pct": -0.82,
    "series": [
     379.74,
     380.11,
@@ -841,14 +841,14 @@
     349.17,
     362.57,
     366.18,
-    365.99
+    363.185
    ]
   },
   "PLTR": {
    "date": "2026-12-16",
-   "close": 179.0,
-   "chg": 1.04,
-   "pct": 0.58,
+   "close": 179.4648,
+   "chg": 1.5048,
+   "pct": 0.85,
    "series": [
     160.39,
     156.56,
@@ -871,14 +871,14 @@
     179.83,
     175.89,
     177.96,
-    179.0
+    179.4648
    ]
   },
   "ORCL": {
    "date": "2026-12-16",
-   "close": 113.86,
-   "chg": 5.54,
-   "pct": 5.11,
+   "close": 107.4405,
+   "chg": -0.8795,
+   "pct": -0.81,
    "series": [
     119.09,
     115.0,
@@ -901,14 +901,14 @@
     97.18,
     98.6,
     108.32,
-    113.86
+    107.4405
    ]
   },
   "SMCI": {
    "date": "2026-12-16",
-   "close": 22.31,
-   "chg": 1.22,
-   "pct": 5.78,
+   "close": 22.5,
+   "chg": 1.41,
+   "pct": 6.69,
    "series": [
     25.03,
     24.14,
@@ -931,14 +931,14 @@
     21.58,
     21.2,
     21.09,
-    22.31
+    22.5
    ]
   },
   "SPCX": {
    "date": "2026-12-16",
-   "close": 149.685,
-   "chg": 0.435,
-   "pct": 0.29,
+   "close": 147.8,
+   "chg": -1.45,
+   "pct": -0.97,
    "series": [
     137.36,
     141.7,
@@ -961,7 +961,7 @@
     144.76,
     146.95,
     149.25,
-    149.685
+    147.8
    ]
   },
   "005930.KS": {
@@ -1028,9 +1028,9 @@
   },
   "TWD=X": {
    "date": "2026-12-16",
-   "close": 33.056,
-   "chg": 0.0014,
-   "pct": 0.0,
+   "close": 33.118,
+   "chg": 0.0634,
+   "pct": 0.19,
    "series": [
     32.8764,
     32.9629,
@@ -1054,14 +1054,14 @@
     33.0366,
     33.0444,
     33.0546,
-    33.056
+    33.118
    ]
   },
   "GC=F": {
    "date": "2026-12-16",
-   "close": 3659.3,
-   "chg": -78.8,
-   "pct": -2.11,
+   "close": 3638.8,
+   "chg": -99.3,
+   "pct": -2.66,
    "series": [
     3853.0,
     3864.2,
@@ -1084,14 +1084,14 @@
     3743.7,
     3689.6001,
     3738.1001,
-    3659.3
+    3638.8
    ]
   },
   "SI=F": {
    "date": "2026-12-16",
-   "close": 42.215,
-   "chg": -0.723,
-   "pct": -1.68,
+   "close": 41.805,
+   "chg": -1.133,
+   "pct": -2.64,
    "series": [
     46.785,
     47.288,
@@ -1114,14 +1114,14 @@
     43.292,
     41.73,
     42.938,
-    42.215
+    41.805
    ]
   },
   "BTC-USD": {
    "date": "2026-12-16",
-   "close": 43446.8203,
-   "chg": -787.5742,
-   "pct": -1.78,
+   "close": 42585.2617,
+   "chg": -1649.1328,
+   "pct": -3.73,
    "series": [
     64855.8438,
     64893.9453,
@@ -1153,7 +1153,7 @@
     47585.7734,
     45696.6406,
     44234.3945,
-    43446.8203
+    42585.2617
    ]
   }
  },
@@ -6008,77 +6008,16 @@
   }
  },
  "etf": {
-  "to_date": "2026-12-15",
-  "updated": "2026-12-15",
+  "to_date": "2026-12-16",
+  "updated": "2026-12-16",
   "increase": [
    {
-    "code": "3491",
-    "name": "昇達科",
-    "lots": 238,
-    "amt": 3.5,
+    "code": "6669",
+    "name": "緯穎",
+    "lots": 778,
+    "amt": 11.71,
     "buy": [
-     "00992A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "2313",
-    "name": "華通電腦",
-    "lots": 1754,
-    "amt": 3.05,
-    "buy": [
-     "00985A",
-     "00991A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "2467",
-    "name": "志聖",
-    "lots": 720,
-    "amt": 1.81,
-    "buy": [
-     "00982A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "5536",
-    "name": "聖暉*",
-    "lots": 145,
-    "amt": 0.96,
-    "buy": [
-     "00982A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "3081",
-    "name": "聯亞光電工業",
-    "lots": 64,
-    "amt": 0.91,
-    "buy": [
-     "00985A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "3661",
-    "name": "世芯-KY",
-    "lots": 20,
-    "amt": 0.9,
-    "buy": [
-     "00407A"
+     "00981A"
     ],
     "sell": [],
     "new": false,
@@ -6087,68 +6026,112 @@
    {
     "code": "3037",
     "name": "欣興電子",
-    "lots": 105,
-    "amt": 0.63,
+    "lots": 1600,
+    "amt": 9.55,
     "buy": [
-     "00985A"
+     "00406A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "3017",
+    "name": "奇鋐科技",
+    "lots": 237,
+    "amt": 5.59,
+    "buy": [
+     "00406A"
     ],
     "sell": [],
     "new": false,
     "exit": false
    },
    {
-    "code": "6669",
-    "name": "緯穎科技",
-    "lots": 23,
-    "amt": 0.35,
+    "code": "6805",
+    "name": "富世達股份有限公司",
+    "lots": 242,
+    "amt": 3.13,
     "buy": [
-     "00418A"
+     "00406A"
     ],
     "sell": [],
     "new": false,
     "exit": false
    },
    {
-    "code": "7750",
-    "name": "新代科技",
-    "lots": 24,
-    "amt": 0.34,
+    "code": "2345",
+    "name": "智邦",
+    "lots": 141,
+    "amt": 2.4,
     "buy": [
-     "00418A"
+     "00407A",
+     "00408A",
+     "00991A",
+     "00994A"
     ],
     "sell": [],
     "new": false,
     "exit": false
    },
    {
-    "code": "5274",
-    "name": "信驊",
-    "lots": 2,
-    "amt": 0.23,
+    "code": "1303",
+    "name": "南亞",
+    "lots": 853,
+    "amt": 1.67,
     "buy": [
+     "00403A",
      "00416A"
     ],
-    "sell": [],
+    "sell": [
+     "00408A",
+     "00418A",
+     "00995A"
+    ],
     "new": false,
-    "exit": false
+    "exit": true
    },
    {
-    "code": "8415",
-    "name": "大國鋼",
-    "lots": 375,
-    "amt": 0.19,
+    "code": "6223",
+    "name": "旺矽科技",
+    "lots": 40,
+    "amt": 1.52,
     "buy": [
-     "00984A"
+     "00991A"
     ],
     "sell": [],
     "new": false,
     "exit": false
    },
    {
-    "code": "3533",
-    "name": "嘉澤",
-    "lots": 5,
-    "amt": 0.08,
+    "code": "2451",
+    "name": "創見",
+    "lots": 423,
+    "amt": 1.02,
+    "buy": [
+     "00982A"
+    ],
+    "sell": [],
+    "new": false,
+    "exit": false
+   },
+   {
+    "code": "2454",
+    "name": "聯發科",
+    "lots": 25,
+    "amt": 0.88,
+    "buy": [
+     "00407A"
+    ],
+    "sell": [],
+    "new": false,
+    "exit": false
+   },
+   {
+    "code": "2881",
+    "name": "富邦金",
+    "lots": 600,
+    "amt": 0.73,
     "buy": [
      "00403A"
     ],
@@ -6157,36 +6140,61 @@
     "exit": false
    },
    {
-    "code": "4904",
-    "name": "遠傳",
-    "lots": 50,
-    "amt": 0.05,
+    "code": "3653",
+    "name": "健策",
+    "lots": 10,
+    "amt": 0.5,
     "buy": [
-     "00408A"
+     "00407A"
     ],
     "sell": [],
     "new": false,
     "exit": false
    },
    {
-    "code": "2912",
-    "name": "統一超商",
-    "lots": 1,
-    "amt": 0.0,
+    "code": "2330",
+    "name": "台積電",
+    "lots": 22,
+    "amt": 0.44,
     "buy": [
-     "00991A"
+     "00408A",
+     "00994A"
+    ],
+    "sell": [],
+    "new": false,
+    "exit": false
+   },
+   {
+    "code": "9933",
+    "name": "中鼎",
+    "lots": 760,
+    "amt": 0.4,
+    "buy": [
+     "00987A"
     ],
     "sell": [],
     "new": true,
     "exit": false
    },
    {
-    "code": "2615",
-    "name": "萬海航運",
-    "lots": 1,
-    "amt": 0.0,
+    "code": "3005",
+    "name": "神基",
+    "lots": 362,
+    "amt": 0.38,
     "buy": [
-     "00991A"
+     "00401A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "5347",
+    "name": "世界",
+    "lots": 300,
+    "amt": 0.33,
+    "buy": [
+     "00403A"
     ],
     "sell": [],
     "new": true,
@@ -6195,76 +6203,24 @@
   ],
   "decrease": [
    {
-    "code": "2454",
-    "name": "聯發科",
-    "lots": -334,
-    "amt": -11.72,
-    "buy": [
-     "00992A"
-    ],
-    "sell": [
-     "00981A"
-    ],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "3231",
-    "name": "緯創",
-    "lots": -5840,
-    "amt": -8.35,
-    "buy": [],
-    "sell": [
-     "00408A",
-     "00981A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "2368",
-    "name": "金像電",
-    "lots": -1063,
-    "amt": -6.94,
-    "buy": [],
-    "sell": [
-     "00405A",
-     "00991A",
-     "00992A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "8046",
-    "name": "南電",
-    "lots": -1220,
-    "amt": -6.14,
+    "code": "3189",
+    "name": "景碩",
+    "lots": -4468,
+    "amt": -18.14,
     "buy": [],
     "sell": [
      "00403A",
-     "00418A"
+     "00418A",
+     "00981A"
     ],
     "new": false,
     "exit": false
    },
    {
-    "code": "6531",
-    "name": "愛普*",
-    "lots": -914,
-    "amt": -3.98,
-    "buy": [],
-    "sell": [
-     "00982A"
-    ],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "2059",
-    "name": "川湖",
-    "lots": -44,
-    "amt": -2.49,
+    "code": "2327",
+    "name": "國巨*",
+    "lots": -2800,
+    "amt": -9.42,
     "buy": [],
     "sell": [
      "00403A"
@@ -6273,50 +6229,92 @@
     "exit": false
    },
    {
-    "code": "8996",
-    "name": "高力",
-    "lots": -180,
-    "amt": -2.04,
+    "code": "3231",
+    "name": "緯創",
+    "lots": -6500,
+    "amt": -9.29,
     "buy": [],
     "sell": [
-     "00405A"
+     "00981A"
     ],
     "new": false,
     "exit": false
    },
    {
-    "code": "1101",
-    "name": "臺灣水泥",
-    "lots": -6941,
-    "amt": -1.6,
+    "code": "3665",
+    "name": "貿聯-KY",
+    "lots": -642,
+    "amt": -8.09,
     "buy": [],
     "sell": [
-     "00985A"
-    ],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "4958",
-    "name": "臻鼎-KY",
-    "lots": -512,
-    "amt": -1.46,
-    "buy": [],
-    "sell": [
-     "00418A",
-     "00991A"
+     "00403A",
+     "00987A",
+     "00992A"
     ],
     "new": false,
     "exit": true
    },
    {
-    "code": "3665",
-    "name": "貿聯-KY",
-    "lots": -100,
-    "amt": -1.26,
+    "code": "2368",
+    "name": "金像電",
+    "lots": -942,
+    "amt": -6.15,
     "buy": [],
     "sell": [
-     "00991A"
+     "00403A",
+     "00992A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6531",
+    "name": "愛普*",
+    "lots": -1292,
+    "amt": -5.62,
+    "buy": [],
+    "sell": [
+     "00982A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "2449",
+    "name": "京元電子",
+    "lots": -3450,
+    "amt": -5.4,
+    "buy": [],
+    "sell": [
+     "00403A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "8046",
+    "name": "南電",
+    "lots": -381,
+    "amt": -1.92,
+    "buy": [],
+    "sell": [
+     "00403A",
+     "00413A",
+     "00416A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6213",
+    "name": "聯茂",
+    "lots": -213,
+    "amt": -1.0,
+    "buy": [],
+    "sell": [
+     "00408A",
+     "00416A",
+     "00994A"
     ],
     "new": false,
     "exit": true
@@ -6324,76 +6322,115 @@
    {
     "code": "2308",
     "name": "台達電",
-    "lots": -117,
-    "amt": -1.14,
-    "buy": [],
+    "lots": -73,
+    "amt": -0.71,
+    "buy": [
+     "00408A",
+     "00994A"
+    ],
     "sell": [
      "00992A"
+    ],
+    "new": true,
+    "exit": true
+   },
+   {
+    "code": "6187",
+    "name": "萬潤科技",
+    "lots": -27,
+    "amt": -0.19,
+    "buy": [],
+    "sell": [
+     "00401A"
     ],
     "new": false,
     "exit": false
    },
    {
-    "code": "1303",
-    "name": "南亞",
-    "lots": -535,
-    "amt": -1.05,
-    "buy": [],
+    "code": "6510",
+    "name": "精測",
+    "lots": -6,
+    "amt": -0.13,
+    "buy": [
+     "00995A"
+    ],
     "sell": [
-     "00408A",
-     "00410A",
-     "00994A"
+     "00987A"
     ],
     "new": false,
     "exit": true
    },
    {
-    "code": "2610",
-    "name": "中華航空",
-    "lots": -4482,
-    "amt": -0.96,
+    "code": "2455",
+    "name": "全新光電科技",
+    "lots": -40,
+    "amt": -0.12,
     "buy": [
-     "00991A"
+     "00413A"
     ],
     "sell": [
-     "00985A"
+     "00401A"
     ],
     "new": true,
     "exit": false
    },
    {
-    "code": "2609",
-    "name": "陽明海運",
-    "lots": -1692,
-    "amt": -0.94,
-    "buy": [
-     "00991A"
-    ],
-    "sell": [
-     "00985A"
-    ],
-    "new": true,
-    "exit": false
-   },
-   {
-    "code": "2603",
-    "name": "長榮海運",
-    "lots": -370,
-    "amt": -0.9,
+    "code": "2891",
+    "name": "中信金",
+    "lots": -225,
+    "amt": -0.12,
     "buy": [],
     "sell": [
-     "00985A"
+     "00408A"
     ],
     "new": false,
-    "exit": false
+    "exit": true
+   },
+   {
+    "code": "7769",
+    "name": "鴻勁",
+    "lots": -2,
+    "amt": -0.07,
+    "buy": [],
+    "sell": [
+     "00401A"
+    ],
+    "new": false,
+    "exit": true
    }
   ],
   "new": [
    {
-    "code": "3533",
-    "name": "嘉澤",
-    "lots": 5,
-    "amt": 0.08,
+    "code": "3005",
+    "name": "神基",
+    "lots": 362,
+    "amt": 0.38,
+    "buy": [
+     "00401A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2455",
+    "name": "全新光電科技",
+    "lots": -40,
+    "amt": -0.12,
+    "buy": [
+     "00413A"
+    ],
+    "sell": [
+     "00401A"
+    ],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2881",
+    "name": "富邦金",
+    "lots": 600,
+    "amt": 0.73,
     "buy": [
      "00403A"
     ],
@@ -6402,36 +6439,96 @@
     "exit": false
    },
    {
-    "code": "2609",
-    "name": "陽明海運",
-    "lots": -1692,
-    "amt": -0.94,
+    "code": "5347",
+    "name": "世界",
+    "lots": 300,
+    "amt": 0.33,
     "buy": [
-     "00991A"
+     "00403A"
     ],
-    "sell": [
-     "00985A"
-    ],
+    "sell": [],
     "new": true,
     "exit": false
    },
    {
-    "code": "2610",
-    "name": "中華航空",
-    "lots": -4482,
-    "amt": -0.96,
+    "code": "1519",
+    "name": "華城",
+    "lots": 50,
+    "amt": 0.27,
     "buy": [
-     "00991A"
+     "00403A"
     ],
-    "sell": [
-     "00985A"
-    ],
+    "sell": [],
     "new": true,
     "exit": false
    },
    {
-    "code": "2912",
-    "name": "統一超商",
+    "code": "6278",
+    "name": "台表科",
+    "lots": 1,
+    "amt": 0.0,
+    "buy": [
+     "00403A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "3037",
+    "name": "欣興電子",
+    "lots": 1600,
+    "amt": 9.55,
+    "buy": [
+     "00406A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2308",
+    "name": "台達電",
+    "lots": -73,
+    "amt": -0.71,
+    "buy": [
+     "00408A",
+     "00994A"
+    ],
+    "sell": [
+     "00992A"
+    ],
+    "new": true,
+    "exit": true
+   },
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "lots": 43,
+    "amt": 0.1,
+    "buy": [
+     "00408A",
+     "00995A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "9933",
+    "name": "中鼎",
+    "lots": 760,
+    "amt": 0.4,
+    "buy": [
+     "00987A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2474",
+    "name": "可成科技",
     "lots": 1,
     "amt": 0.0,
     "buy": [
@@ -6442,8 +6539,8 @@
     "exit": false
    },
    {
-    "code": "2615",
-    "name": "萬海航運",
+    "code": "2542",
+    "name": "興富發建",
     "lots": 1,
     "amt": 0.0,
     "buy": [
@@ -6456,15 +6553,13 @@
   ],
   "exit": [
    {
-    "code": "2368",
-    "name": "金像電",
-    "lots": -1063,
-    "amt": -6.94,
+    "code": "7769",
+    "name": "鴻勁",
+    "lots": -2,
+    "amt": -0.07,
     "buy": [],
     "sell": [
-     "00405A",
-     "00991A",
-     "00992A"
+     "00401A"
     ],
     "new": false,
     "exit": true
@@ -6472,65 +6567,77 @@
    {
     "code": "1303",
     "name": "南亞",
-    "lots": -535,
-    "amt": -1.05,
-    "buy": [],
+    "lots": 853,
+    "amt": 1.67,
+    "buy": [
+     "00403A",
+     "00416A"
+    ],
     "sell": [
      "00408A",
-     "00410A",
-     "00994A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "3189",
-    "name": "景碩",
-    "lots": -169,
-    "amt": -0.69,
-    "buy": [],
-    "sell": [
-     "00408A",
-     "00994A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "3231",
-    "name": "緯創",
-    "lots": -5840,
-    "amt": -8.35,
-    "buy": [],
-    "sell": [
-     "00408A",
-     "00981A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "6510",
-    "name": "精測",
-    "lots": -10,
-    "amt": -0.21,
-    "buy": [],
-    "sell": [
-     "00408A",
-     "00994A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "4958",
-    "name": "臻鼎-KY",
-    "lots": -512,
-    "amt": -1.46,
-    "buy": [],
-    "sell": [
      "00418A",
-     "00991A"
+     "00995A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "2368",
+    "name": "金像電",
+    "lots": -942,
+    "amt": -6.15,
+    "buy": [],
+    "sell": [
+     "00403A",
+     "00992A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "2449",
+    "name": "京元電子",
+    "lots": -3450,
+    "amt": -5.4,
+    "buy": [],
+    "sell": [
+     "00403A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "2059",
+    "name": "川湖",
+    "lots": -1,
+    "amt": -0.06,
+    "buy": [],
+    "sell": [
+     "00403A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "3264",
+    "name": "欣銓",
+    "lots": -1,
+    "amt": -0.0,
+    "buy": [],
+    "sell": [
+     "00403A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6442",
+    "name": "光聖",
+    "lots": -1,
+    "amt": -0.01,
+    "buy": [],
+    "sell": [
+     "00403A"
     ],
     "new": false,
     "exit": true
@@ -6538,35 +6645,130 @@
    {
     "code": "3665",
     "name": "貿聯-KY",
-    "lots": -100,
-    "amt": -1.26,
+    "lots": -642,
+    "amt": -8.09,
     "buy": [],
     "sell": [
-     "00991A"
+     "00403A",
+     "00987A",
+     "00992A"
     ],
     "new": false,
     "exit": true
    },
    {
-    "code": "6505",
-    "name": "台塑石化",
-    "lots": -8,
-    "amt": -0.01,
+    "code": "8046",
+    "name": "南電",
+    "lots": -381,
+    "amt": -1.92,
     "buy": [],
     "sell": [
-     "00991A"
+     "00403A",
+     "00413A",
+     "00416A"
     ],
     "new": false,
     "exit": true
    },
    {
-    "code": "7769",
-    "name": "鴻勁",
-    "lots": -17,
-    "amt": -0.48,
+    "code": "2308",
+    "name": "台達電",
+    "lots": -73,
+    "amt": -0.71,
+    "buy": [
+     "00408A",
+     "00994A"
+    ],
+    "sell": [
+     "00992A"
+    ],
+    "new": true,
+    "exit": true
+   },
+   {
+    "code": "2891",
+    "name": "中信金",
+    "lots": -225,
+    "amt": -0.12,
     "buy": [],
     "sell": [
+     "00408A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6213",
+    "name": "聯茂",
+    "lots": -213,
+    "amt": -1.0,
+    "buy": [],
+    "sell": [
+     "00408A",
+     "00416A",
+     "00994A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "3026",
+    "name": "禾伸堂",
+    "lots": -21,
+    "amt": -0.07,
+    "buy": [],
+    "sell": [
+     "00413A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6531",
+    "name": "愛普*",
+    "lots": -1292,
+    "amt": -5.62,
+    "buy": [],
+    "sell": [
+     "00982A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6510",
+    "name": "精測",
+    "lots": -6,
+    "amt": -0.13,
+    "buy": [
      "00995A"
+    ],
+    "sell": [
+     "00987A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "8299",
+    "name": "群聯電子",
+    "lots": -1,
+    "amt": -0.02,
+    "buy": [],
+    "sell": [
+     "00991A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "2883",
+    "name": "凱基金融",
+    "lots": -8,
+    "amt": -0.0,
+    "buy": [],
+    "sell": [
+     "00991A"
     ],
     "new": false,
     "exit": true
@@ -6577,22 +6779,28 @@
     "code": "00981A",
     "name": "主動統一台股增長",
     "issuer": "統一",
-    "scale": 2342.9,
-    "data_date": "2026-12-15",
+    "scale": 2414.0,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.26,
+    "premium": 0.45,
     "events": [
      {
-      "code": "2454",
-      "name": "聯發科",
+      "code": "6669",
+      "name": "緯穎",
+      "type": "INCREASE",
+      "lots": 778
+     },
+     {
+      "code": "3189",
+      "name": "景碩",
       "type": "DECREASE",
-      "lots": -434
+      "lots": -2216
      },
      {
       "code": "3231",
       "name": "緯創",
       "type": "DECREASE",
-      "lots": -5797
+      "lots": -6500
      }
     ]
    },
@@ -6600,38 +6808,123 @@
     "code": "00406A",
     "name": "主動中信台灣收益",
     "issuer": "中信",
-    "scale": 1732.6,
-    "data_date": "2026-12-15",
+    "scale": 1852.0,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.17,
-    "events": []
+    "premium": 0.33,
+    "events": [
+     {
+      "code": "3017",
+      "name": "奇鋐科技",
+      "type": "INCREASE",
+      "lots": 237
+     },
+     {
+      "code": "6805",
+      "name": "富世達股份有限公司",
+      "type": "INCREASE",
+      "lots": 242
+     },
+     {
+      "code": "3037",
+      "name": "欣興電子",
+      "type": "ADD",
+      "lots": 1600
+     }
+    ]
    },
    {
     "code": "00403A",
     "name": "主動統一升級50",
     "issuer": "統一",
-    "scale": 1047.0,
-    "data_date": "2026-12-15",
+    "scale": 1081.0,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.28,
+    "premium": 0.13,
     "events": [
+     {
+      "code": "1303",
+      "name": "南亞",
+      "type": "INCREASE",
+      "lots": 1400
+     },
+     {
+      "code": "2327",
+      "name": "國巨*",
+      "type": "DECREASE",
+      "lots": -2800
+     },
+     {
+      "code": "3189",
+      "name": "景碩",
+      "type": "DECREASE",
+      "lots": -2200
+     },
+     {
+      "code": "2368",
+      "name": "金像電",
+      "type": "DECREASE",
+      "lots": -550
+     },
+     {
+      "code": "2881",
+      "name": "富邦金",
+      "type": "ADD",
+      "lots": 600
+     },
+     {
+      "code": "5347",
+      "name": "世界",
+      "type": "ADD",
+      "lots": 300
+     },
+     {
+      "code": "1519",
+      "name": "華城",
+      "type": "ADD",
+      "lots": 50
+     },
+     {
+      "code": "6278",
+      "name": "台表科",
+      "type": "ADD",
+      "lots": 1
+     },
+     {
+      "code": "2449",
+      "name": "京元電子",
+      "type": "REMOVE",
+      "lots": -3450
+     },
      {
       "code": "2059",
       "name": "川湖",
-      "type": "DECREASE",
-      "lots": -44
+      "type": "REMOVE",
+      "lots": -1
      },
      {
-      "code": "3533",
-      "name": "嘉澤",
-      "type": "ADD",
-      "lots": 5
+      "code": "3264",
+      "name": "欣銓",
+      "type": "REMOVE",
+      "lots": -1
+     },
+     {
+      "code": "6442",
+      "name": "光聖",
+      "type": "REMOVE",
+      "lots": -1
+     },
+     {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "type": "REMOVE",
+      "lots": -1
      },
      {
       "code": "8046",
       "name": "南電",
-      "type": "DECREASE",
-      "lots": -1149
+      "type": "REMOVE",
+      "lots": -1
      }
     ]
    },
@@ -6639,62 +6932,44 @@
     "code": "00991A",
     "name": "主動復華未來50",
     "issuer": "復華",
-    "scale": 491.3,
-    "data_date": "2026-12-15",
+    "scale": 511.8,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.28,
+    "premium": 0.18,
     "events": [
      {
-      "code": "2313",
-      "name": "華通電腦",
+      "code": "2345",
+      "name": "智邦科技",
       "type": "INCREASE",
-      "lots": 1200
+      "lots": 100
      },
      {
-      "code": "2912",
-      "name": "統一超商",
+      "code": "6223",
+      "name": "旺矽科技",
+      "type": "INCREASE",
+      "lots": 40
+     },
+     {
+      "code": "2474",
+      "name": "可成科技",
       "type": "ADD",
       "lots": 1
      },
      {
-      "code": "2615",
-      "name": "萬海航運",
+      "code": "2542",
+      "name": "興富發建",
       "type": "ADD",
       "lots": 1
      },
      {
-      "code": "2609",
-      "name": "陽明海運",
-      "type": "ADD",
-      "lots": 1
-     },
-     {
-      "code": "2610",
-      "name": "中華航空",
-      "type": "ADD",
-      "lots": 1
-     },
-     {
-      "code": "2368",
-      "name": "金像電子",
+      "code": "8299",
+      "name": "群聯電子",
       "type": "REMOVE",
-      "lots": -220
+      "lots": -1
      },
      {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "type": "REMOVE",
-      "lots": -100
-     },
-     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "type": "REMOVE",
-      "lots": -450
-     },
-     {
-      "code": "6505",
-      "name": "台塑石化",
+      "code": "2883",
+      "name": "凱基金融",
       "type": "REMOVE",
       "lots": -8
      }
@@ -6704,28 +6979,22 @@
     "code": "00982A",
     "name": "主動群益台灣強棒",
     "issuer": "群益",
-    "scale": 355.8,
-    "data_date": "2026-12-15",
+    "scale": 371.1,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.21,
+    "premium": 0.33,
     "events": [
      {
-      "code": "5536",
-      "name": "聖暉*",
+      "code": "2451",
+      "name": "創見",
       "type": "INCREASE",
-      "lots": 145
+      "lots": 423
      },
      {
       "code": "6531",
       "name": "愛普*",
-      "type": "DECREASE",
-      "lots": -914
-     },
-     {
-      "code": "2467",
-      "name": "志聖",
-      "type": "INCREASE",
-      "lots": 720
+      "type": "REMOVE",
+      "lots": -1292
      }
     ]
    },
@@ -6733,34 +7002,28 @@
     "code": "00992A",
     "name": "主動群益科技創新",
     "issuer": "群益",
-    "scale": 352.9,
-    "data_date": "2026-12-15",
+    "scale": 370.2,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.18,
+    "premium": 0.78,
     "events": [
      {
-      "code": "2454",
-      "name": "聯發科",
-      "type": "INCREASE",
-      "lots": 100
-     },
-     {
-      "code": "3491",
-      "name": "昇達科",
-      "type": "INCREASE",
-      "lots": 238
+      "code": "3665",
+      "name": "貿聯-KY",
+      "type": "DECREASE",
+      "lots": -577
      },
      {
       "code": "2368",
       "name": "金像電",
-      "type": "DECREASE",
-      "lots": -393
+      "type": "REMOVE",
+      "lots": -392
      },
      {
       "code": "2308",
       "name": "台達電",
-      "type": "DECREASE",
-      "lots": -117
+      "type": "REMOVE",
+      "lots": -116
      }
     ]
    },
@@ -6781,72 +7044,35 @@
     "scale": 226.4,
     "data_date": "2026-12-15",
     "status": "ok",
-    "premium": 0.13,
-    "events": [
-     {
-      "code": "3037",
-      "name": "欣興電子",
-      "type": "INCREASE",
-      "lots": 105
-     },
-     {
-      "code": "3081",
-      "name": "聯亞光電工業",
-      "type": "INCREASE",
-      "lots": 64
-     },
-     {
-      "code": "2313",
-      "name": "華通電腦",
-      "type": "INCREASE",
-      "lots": 554
-     },
-     {
-      "code": "1101",
-      "name": "臺灣水泥",
-      "type": "DECREASE",
-      "lots": -6941
-     },
-     {
-      "code": "2027",
-      "name": "大成不銹鋼工業",
-      "type": "DECREASE",
-      "lots": -1854
-     },
-     {
-      "code": "2603",
-      "name": "長榮海運",
-      "type": "DECREASE",
-      "lots": -370
-     },
-     {
-      "code": "2609",
-      "name": "陽明海運",
-      "type": "DECREASE",
-      "lots": -1693
-     },
-     {
-      "code": "2610",
-      "name": "中華航空",
-      "type": "DECREASE",
-      "lots": -4483
-     }
-    ]
+    "premium": null,
+    "events": []
    },
    {
     "code": "00407A",
     "name": "主動凱基台灣",
     "issuer": "凱基",
-    "scale": 170.8,
-    "data_date": "2026-12-15",
+    "scale": 178.2,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.15,
+    "premium": 0.29,
     "events": [
      {
-      "code": "3661",
-      "name": "世芯-KY",
+      "code": "2454",
+      "name": "聯發科",
       "type": "INCREASE",
-      "lots": 20
+      "lots": 25
+     },
+     {
+      "code": "2345",
+      "name": "智邦",
+      "type": "INCREASE",
+      "lots": 30
+     },
+     {
+      "code": "3653",
+      "name": "健策",
+      "type": "INCREASE",
+      "lots": 10
      }
     ]
    },
@@ -6854,24 +7080,11 @@
     "code": "00405A",
     "name": "主動富邦台灣龍耀",
     "issuer": "富邦",
-    "scale": 166.4,
-    "data_date": "2026-12-15",
+    "scale": 173.3,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.17,
-    "events": [
-     {
-      "code": "2368",
-      "name": "金像電",
-      "type": "DECREASE",
-      "lots": -450
-     },
-     {
-      "code": "8996",
-      "name": "高力",
-      "type": "DECREASE",
-      "lots": -180
-     }
-    ]
+    "premium": 0.0,
+    "events": []
    },
    {
     "code": "00980A",
@@ -6880,17 +7093,17 @@
     "scale": 137.1,
     "data_date": "2026-12-15",
     "status": "ok",
-    "premium": 0.0,
+    "premium": null,
     "events": []
    },
    {
     "code": "00415A",
     "name": "主動群益核心50",
     "issuer": "群益",
-    "scale": 99.8,
-    "data_date": "2026-12-15",
+    "scale": 104.5,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.16,
+    "premium": 0.31,
     "events": []
    },
    {
@@ -6900,7 +7113,7 @@
     "scale": 82.5,
     "data_date": "2026-12-15",
     "status": "ok",
-    "premium": -0.13,
+    "premium": null,
     "events": []
    },
    {
@@ -6910,48 +7123,29 @@
     "scale": 80.5,
     "data_date": "2026-12-15",
     "status": "ok",
-    "premium": 0.09,
-    "events": [
-     {
-      "code": "8415",
-      "name": "大國鋼",
-      "type": "INCREASE",
-      "lots": 375
-     }
-    ]
+    "premium": null,
+    "events": []
    },
    {
     "code": "00418A",
     "name": "主動復華台灣新星",
     "issuer": "復華",
-    "scale": 69.9,
-    "data_date": "2026-12-15",
+    "scale": 72.6,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.0,
+    "premium": 0.39,
     "events": [
      {
-      "code": "4958",
-      "name": "臻鼎-KY",
+      "code": "1303",
+      "name": "南亞塑膠",
       "type": "DECREASE",
-      "lots": -62
+      "lots": -110
      },
      {
-      "code": "6669",
-      "name": "緯穎科技",
-      "type": "INCREASE",
-      "lots": 23
-     },
-     {
-      "code": "7750",
-      "name": "新代科技",
-      "type": "INCREASE",
-      "lots": 24
-     },
-     {
-      "code": "8046",
-      "name": "南亞電路",
+      "code": "3189",
+      "name": "景碩科技",
       "type": "DECREASE",
-      "lots": -71
+      "lots": -52
      }
     ]
    },
@@ -6962,28 +7156,40 @@
     "scale": 65.2,
     "data_date": "2026-12-15",
     "status": "ok",
-    "premium": -0.12,
+    "premium": null,
     "events": []
    },
    {
     "code": "00416A",
     "name": "主動台新臺灣中小",
     "issuer": "台新",
-    "scale": 57.6,
-    "data_date": "2026-12-15",
+    "scale": 60.1,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.42,
+    "premium": 0.14,
     "events": [
      {
-      "code": "5274",
-      "name": "信驊",
+      "code": "3661",
+      "name": "世芯-KY",
       "type": "INCREASE",
-      "lots": 2
+      "lots": 4
+     },
+     {
+      "code": "1303",
+      "name": "南亞",
+      "type": "INCREASE",
+      "lots": 40
+     },
+     {
+      "code": "8046",
+      "name": "南電",
+      "type": "REMOVE",
+      "lots": -340
      },
      {
       "code": "6213",
       "name": "聯茂",
-      "type": "DECREASE",
+      "type": "REMOVE",
       "lots": -139
      }
     ]
@@ -6993,35 +7199,72 @@
     "name": "主動摩根台灣鑫收",
     "issuer": "摩根",
     "scale": 39.7,
-    "data_date": "2026-12-15",
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.2,
-    "events": []
+    "premium": 3.22,
+    "events": [
+     {
+      "code": "3005",
+      "name": "神基",
+      "type": "ADD",
+      "lots": 362
+     },
+     {
+      "code": "2455",
+      "name": "全新光電科技",
+      "type": "DECREASE",
+      "lots": -65
+     },
+     {
+      "code": "6187",
+      "name": "萬潤科技",
+      "type": "DECREASE",
+      "lots": -27
+     },
+     {
+      "code": "7769",
+      "name": "鴻勁",
+      "type": "REMOVE",
+      "lots": -2
+     }
+    ]
    },
    {
     "code": "00404A",
     "name": "主動聯博動能50",
     "issuer": "聯博",
-    "scale": 34.1,
-    "data_date": "2026-12-15",
+    "scale": 33.6,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.42,
+    "premium": -0.28,
     "events": []
    },
    {
     "code": "00995A",
     "name": "主動中信台灣卓越",
     "issuer": "中信",
-    "scale": 32.1,
-    "data_date": "2026-12-15",
+    "scale": 33.6,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": -0.18,
+    "premium": 0.44,
     "events": [
      {
-      "code": "7769",
-      "name": "鴻勁",
+      "code": "6510",
+      "name": "中華精測科技",
+      "type": "INCREASE",
+      "lots": 19
+     },
+     {
+      "code": "6285",
+      "name": "啟碁科技",
+      "type": "INCREASE",
+      "lots": 27
+     },
+     {
+      "code": "1303",
+      "name": "南亞塑膠工業",
       "type": "REMOVE",
-      "lots": -17
+      "lots": -442
      }
     ]
    },
@@ -7029,28 +7272,40 @@
     "code": "00994A",
     "name": "主動第一金台股優",
     "issuer": "第一金",
-    "scale": 23.9,
-    "data_date": "2026-12-15",
+    "scale": 24.9,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.28,
+    "premium": 0.18,
     "events": [
      {
-      "code": "3189",
-      "name": "景碩",
-      "type": "REMOVE",
-      "lots": -120
+      "code": "2330",
+      "name": "台積電",
+      "type": "INCREASE",
+      "lots": 12
      },
      {
-      "code": "1303",
-      "name": "南亞",
-      "type": "REMOVE",
-      "lots": -137
+      "code": "2345",
+      "name": "智邦",
+      "type": "INCREASE",
+      "lots": 7
      },
      {
-      "code": "6510",
-      "name": "精測",
+      "code": "3105",
+      "name": "穩懋",
+      "type": "INCREASE",
+      "lots": 30
+     },
+     {
+      "code": "2308",
+      "name": "台達電",
+      "type": "ADD",
+      "lots": 26
+     },
+     {
+      "code": "6213",
+      "name": "聯茂",
       "type": "REMOVE",
-      "lots": -8
+      "lots": -48
      }
     ]
    },
@@ -7058,77 +7313,138 @@
     "code": "00410A",
     "name": "主動永豐科技趨勢",
     "issuer": "永豐",
-    "scale": 18.6,
-    "data_date": "2026-12-15",
+    "scale": 19.4,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.22,
-    "events": [
-     {
-      "code": "1303",
-      "name": "南亞",
-      "type": "REMOVE",
-      "lots": -360
-     }
-    ]
+    "premium": 0.32,
+    "events": []
    },
    {
     "code": "00987A",
     "name": "主動台新優勢成長",
     "issuer": "台新",
-    "scale": 15.8,
-    "data_date": "2026-12-15",
+    "scale": 16.3,
+    "data_date": "2026-12-16",
     "status": "ok",
-    "premium": 0.28,
-    "events": []
-   },
-   {
-    "code": "00413A",
-    "name": "主動玉山關鍵科技",
-    "issuer": "玉山",
-    "scale": 11.1,
-    "data_date": "2026-12-15",
-    "status": "ok",
-    "premium": 0.0,
-    "events": []
-   },
-   {
-    "code": "00408A",
-    "name": "主動第一金優股息",
-    "issuer": "第一金",
-    "scale": 10.9,
-    "data_date": "2026-12-15",
-    "status": "ok",
-    "premium": 0.15,
+    "premium": 1.0,
     "events": [
      {
-      "code": "4904",
-      "name": "遠傳",
-      "type": "INCREASE",
-      "lots": 50
+      "code": "9933",
+      "name": "中鼎",
+      "type": "ADD",
+      "lots": 760
      },
      {
-      "code": "1303",
-      "name": "南亞",
-      "type": "DECREASE",
-      "lots": -38
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
+      "code": "3665",
+      "name": "貿聯 -KY",
       "type": "REMOVE",
-      "lots": -49
-     },
-     {
-      "code": "3231",
-      "name": "緯創",
-      "type": "REMOVE",
-      "lots": -43
+      "lots": -64
      },
      {
       "code": "6510",
       "name": "精測",
       "type": "REMOVE",
-      "lots": -2
+      "lots": -25
+     }
+    ]
+   },
+   {
+    "code": "00413A",
+    "name": "主動玉山關鍵科技",
+    "issuer": "玉山",
+    "scale": 11.6,
+    "data_date": "2026-12-16",
+    "status": "ok",
+    "premium": 0.0,
+    "events": [
+     {
+      "code": "3105",
+      "name": "穩懋",
+      "type": "INCREASE",
+      "lots": 5
+     },
+     {
+      "code": "2455",
+      "name": "全新",
+      "type": "ADD",
+      "lots": 25
+     },
+     {
+      "code": "8046",
+      "name": "南電",
+      "type": "REMOVE",
+      "lots": -40
+     },
+     {
+      "code": "3026",
+      "name": "禾伸堂",
+      "type": "REMOVE",
+      "lots": -21
+     }
+    ]
+   },
+   {
+    "code": "00408A",
+    "name": "主動第一金優股息",
+    "issuer": "第一金",
+    "scale": 11.2,
+    "data_date": "2026-12-16",
+    "status": "ok",
+    "premium": 1.0,
+    "events": [
+     {
+      "code": "2330",
+      "name": "台積電",
+      "type": "INCREASE",
+      "lots": 10
+     },
+     {
+      "code": "2345",
+      "name": "智邦",
+      "type": "INCREASE",
+      "lots": 4
+     },
+     {
+      "code": "3661",
+      "name": "世芯-KY",
+      "type": "INCREASE",
+      "lots": 3
+     },
+     {
+      "code": "2308",
+      "name": "台達電",
+      "type": "ADD",
+      "lots": 17
+     },
+     {
+      "code": "3105",
+      "name": "穩懋",
+      "type": "INCREASE",
+      "lots": 12
+     },
+     {
+      "code": "6285",
+      "name": "啟碁",
+      "type": "ADD",
+      "lots": 16
+     },
+     {
+      "code": "2891",
+      "name": "中信金",
+      "type": "REMOVE",
+      "lots": -225
+     },
+     {
+      "code": "6213",
+      "name": "聯茂",
+      "type": "REMOVE",
+      "lots": -26
+     },
+     {
+      "code": "1303",
+      "name": "南亞",
+      "type": "REMOVE",
+      "lots": -35
      }
     ]
    },
@@ -7145,68 +7461,68 @@
   ],
   "watch_holders": {
    "2308": {
-    "etfs": 16,
-    "weight": 29.6089
+    "etfs": 17,
+    "weight": 32.0686
    },
    "2317": {
     "etfs": 10,
-    "weight": 11.5479
+    "weight": 11.6618
    },
    "2330": {
     "etfs": 25,
-    "weight": 284.4826
+    "weight": 282.1278
    },
    "2345": {
     "etfs": 19,
-    "weight": 54.4172
+    "weight": 57.5163
    },
    "2368": {
-    "etfs": 19,
-    "weight": 32.9967
+    "etfs": 18,
+    "weight": 32.1383
    },
    "2382": {
     "etfs": 11,
-    "weight": 9.9007
+    "weight": 9.8122
    },
    "2454": {
     "etfs": 25,
-    "weight": 140.8681
+    "weight": 142.4009
    },
    "3017": {
     "etfs": 24,
-    "weight": 112.6472
+    "weight": 115.7169
    },
    "3037": {
-    "etfs": 21,
-    "weight": 74.2812
+    "etfs": 22,
+    "weight": 75.8579
    },
    "3231": {
     "etfs": 15,
-    "weight": 15.9013
+    "weight": 15.2069
    },
    "3653": {
     "etfs": 24,
-    "weight": 100.002
+    "weight": 100.8678
    },
    "4979": {
     "etfs": 1,
-    "weight": 0.05
+    "weight": 0.04
    },
    "6223": {
     "etfs": 24,
-    "weight": 78.77
+    "weight": 78.3531
    },
    "6274": {
     "etfs": 8,
-    "weight": 9.1001
+    "weight": 9.0242
    },
    "6515": {
     "etfs": 10,
-    "weight": 9.1837
+    "weight": 9.156
    },
    "6669": {
     "etfs": 20,
-    "weight": 20.2235
+    "weight": 21.5055
    }
   }
  },
@@ -7307,23 +7623,39 @@
   },
   {
    "level": "warn",
-   "text": "新台幣貶值（33.056），外資資金偏流出"
+   "text": "新台幣貶值（33.118），外資資金偏流出"
   },
   {
    "level": "bull",
    "text": "投信連 5 日買超 健策(3653)"
   },
   {
-   "level": "bear",
-   "text": "主動式 ETF 共識減碼 緯創(3231)：2 檔、-5,840 張"
+   "level": "bull",
+   "text": "主動式 ETF 共識加碼 智邦(2345)：4 檔、+141 張"
+  },
+  {
+   "level": "bull",
+   "text": "主動式 ETF 共識加碼 台積電(2330)：2 檔、+22 張"
   },
   {
    "level": "bear",
-   "text": "主動式 ETF 共識減碼 金像電(2368)：3 檔、-1,063 張"
+   "text": "主動式 ETF 共識減碼 景碩(3189)：3 檔、-4,468 張"
   },
   {
    "level": "bear",
-   "text": "主動式 ETF 共識減碼 南亞(1303)：3 檔、-535 張"
+   "text": "主動式 ETF 共識減碼 貿聯-KY(3665)：3 檔、-642 張"
+  },
+  {
+   "level": "bear",
+   "text": "主動式 ETF 共識減碼 金像電(2368)：2 檔、-942 張"
+  },
+  {
+   "level": "bear",
+   "text": "主動式 ETF 共識減碼 南電(8046)：3 檔、-381 張"
+  },
+  {
+   "level": "bear",
+   "text": "主動式 ETF 共識減碼 聯茂(6213)：3 檔、-213 張"
   }
  ]
 }
