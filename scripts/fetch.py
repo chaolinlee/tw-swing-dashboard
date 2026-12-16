@@ -6,6 +6,7 @@ import csv
 import io
 import json
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -223,16 +224,41 @@ def tdcc_big_holders():
 
 # ---------------------------------------------------------------- 美股／總經
 
-def yahoo(symbol):
-    j = get_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(symbol)}?range=1mo&interval=1d", pause=0.5)
+def _yahoo_once(host, symbol):
+    # 加 _=時間戳 避免拿到 CDN 快取的舊回應
+    j = get_json(f"https://{host}.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(symbol)}"
+                 f"?range=1mo&interval=1d&_={int(time.time())}", pause=0.5)
     try:
         res = j["chart"]["result"][0]
         ts = res["timestamp"]
         closes = res["indicators"]["quote"][0]["close"]
+        meta = res.get("meta", {})
     except Exception:  # noqa: BLE001
         return None
     pts = [(datetime.fromtimestamp(t, TW).strftime("%Y-%m-%d"), c) for t, c in zip(ts, closes) if c is not None]
+    # K 線最後一根缺值（或還沒出現）時，用 meta 的最新成交價補上；日期以交易所當地時間比較
+    rmp, rmt = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+    if pts and rmp and rmt:
+        ex = timezone(timedelta(seconds=meta.get("gmtoffset") or 0))
+        valid_ts = [t for t, c in zip(ts, closes) if c is not None]
+        last_ex = datetime.fromtimestamp(valid_ts[-1], ex).strftime("%Y-%m-%d")
+        rmt_ex = datetime.fromtimestamp(rmt, ex).strftime("%Y-%m-%d")
+        if rmt_ex > last_ex:
+            pts.append((rmt_ex, rmp))
     if len(pts) < 2:
+        return None
+    return pts
+
+
+def yahoo(symbol, min_date=None):
+    """先問 query1；沒拿到或日期比 min_date（上一版）舊，再問 query2，取較新的。"""
+    pts = _yahoo_once("query1", symbol)
+    if pts is None or (min_date and pts[-1][0] < min_date):
+        alt = _yahoo_once("query2", symbol)
+        if alt and (pts is None or alt[-1][0] > pts[-1][0]):
+            print(f"  · {symbol} 改用 query2（{pts[-1][0] if pts else '無資料'} → {alt[-1][0]}）")
+            pts = alt
+    if pts is None:
         return None
     last, prev = pts[-1][1], pts[-2][1]
     return {"date": pts[-1][0], "close": round(last, 4), "chg": round(last - prev, 4),
@@ -537,10 +563,21 @@ def main():
 
     print("美股／總經")
     us = {}
+    prev_us = last_out.get("us") or {}
     for sym, _ in CONFIG["us_symbols"]:
-        q = yahoo(sym)
-        if q:
+        old = prev_us.get(sym)
+        q = yahoo(sym, old["date"] if old else None)
+        if not q:
+            if old:
+                print(f"  ! {sym} 抓不到，沿用上次 {old['date']}")
+                us[sym] = old
+            continue
+        if old and q["date"] < old["date"]:
+            print(f"  ! {sym} 新資料 {q['date']} 比上次 {old['date']} 舊，沿用上次")
+            us[sym] = old
+        else:
             us[sym] = q
+    print(f"  美股日期：{dict(sorted(Counter(v['date'] for v in us.values()).items()))}")
     try:
         ust = treasury(now)
     except Exception as e:  # noqa: BLE001
