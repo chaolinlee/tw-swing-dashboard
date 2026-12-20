@@ -6,7 +6,8 @@ const sgn = (v, d = 0) => (v == null ? "—" : (v > 0 ? "+" : "") + fmt(v, d));
 const yi = (v) => (v == null ? null : v / 1e8); // 元 → 億
 const lots = (v) => (v == null ? null : Math.round(v / 1000)); // 股 → 張
 
-function spark(values, { baseline } = {}) {
+// trend：決定線條顏色的漲跌值（有給就跟卡片當日漲跌一致，沒給才看整段頭尾）
+function spark(values, { baseline, trend } = {}) {
   const v = values.filter((x) => x != null);
   if (v.length < 2) return "";
   let min = Math.min(...v), max = Math.max(...v);
@@ -14,7 +15,8 @@ function spark(values, { baseline } = {}) {
   const W = 200, H = 36, span = max - min || 1;
   const y = (x) => (H - 3 - ((x - min) / span) * (H - 6)).toFixed(1);
   const pts = v.map((x, i) => `${((i / (v.length - 1)) * W).toFixed(1)},${y(x)}`).join(" ");
-  const color = v[v.length - 1] >= v[0] ? "var(--up)" : "var(--down)";
+  const t = trend != null ? trend : v[v.length - 1] - v[0];
+  const color = t > 0 ? "var(--up)" : t < 0 ? "var(--down)" : "var(--muted)";
   const base = baseline != null
     ? `<line x1="0" x2="${W}" y1="${y(baseline)}" y2="${y(baseline)}" stroke="var(--muted)" stroke-dasharray="3 3" stroke-width="1"/>` : "";
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${base}<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
@@ -24,7 +26,7 @@ function card({ label, value, delta, deltaVal, sub, series, baseline }) {
   return `<div class="card"><div class="label">${label}</div>
     <div class="value">${value}</div>
     ${delta != null ? `<div class="delta ${cls(deltaVal)}">${delta}</div>` : ""}
-    ${series ? spark(series, { baseline }) : ""}
+    ${series ? spark(series, { baseline, trend: delta != null ? deltaVal : null }) : ""}
     ${sub ? `<div class="sub">${sub}</div>` : ""}</div>`;
 }
 
@@ -119,7 +121,7 @@ function render(d) {
     twd && card({
       label: "美元/新台幣", value: fmt(twd.close, 3),
       delta: `${sgn(twd.chg, 3)}（${twd.chg < 0 ? "台幣升值" : twd.chg > 0 ? "台幣貶值" : "持平"}）`,
-      deltaVal: -twd.chg, series: twd.series.map((x) => -x), sub: "走勢線向上＝台幣升值",
+      deltaVal: twd.chg, series: twd.series, sub: "數字上升＝台幣貶值",
     }),
     T.market && card({
       label: "電子類成交比重（收盤）", value: fmt(T.market.elec_share, 1) + "%",
