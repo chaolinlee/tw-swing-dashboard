@@ -121,7 +121,8 @@ function render(d) {
     twd && card({
       label: "美元/新台幣", value: fmt(twd.close, 3),
       delta: `${sgn(twd.chg, 3)}（${twd.chg < 0 ? "台幣升值" : twd.chg > 0 ? "台幣貶值" : "持平"}）`,
-      deltaVal: twd.chg, series: twd.series, sub: "數字上升＝台幣貶值",
+      // 以台幣角度上色：台幣升值紅、貶值綠；走勢線也翻成「往上＝台幣升值」
+      deltaVal: -twd.chg, series: twd.series.map((x) => -x), sub: "紅＝台幣升值、綠＝台幣貶值｜走勢線向上＝台幣升值",
     }),
     T.market && card({
       label: "電子類成交比重（收盤）", value: fmt(T.market.elec_share, 1) + "%",
