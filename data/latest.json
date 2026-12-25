@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:30+08:00",
+ "generated_at": "2026-12-25T22:45+08:00",
  "tw_date": "2026-12-24",
  "config": {
   "history_days": 20,
@@ -1094,9 +1094,9 @@
   },
   "BTC-USD": {
    "date": "2026-12-25",
-   "close": 50365.1289,
-   "chg": 1177.6328,
-   "pct": 2.39,
+   "close": 49408.5117,
+   "chg": 221.0156,
+   "pct": 0.45,
    "series": [
     60378.1992,
     60494.7109,
@@ -1128,7 +1128,7 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    50365.1289
+    49408.5117
    ]
   }
  },
@@ -6044,6 +6044,18 @@
     "exit": false
    },
    {
+    "code": "2379",
+    "name": "瑞昱",
+    "lots": 102,
+    "amt": 0.85,
+    "buy": [
+     "00416A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
     "code": "2345",
     "name": "智邦",
     "lots": 51,
@@ -6074,6 +6086,42 @@
     "amt": 0.75,
     "buy": [
      "00982A"
+    ],
+    "sell": [],
+    "new": false,
+    "exit": false
+   },
+   {
+    "code": "3406",
+    "name": "玉晶光",
+    "lots": 100,
+    "amt": 0.65,
+    "buy": [
+     "00416A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2395",
+    "name": "研華",
+    "lots": 67,
+    "amt": 0.54,
+    "buy": [
+     "00987A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "6231",
+    "name": "系微",
+    "lots": 121,
+    "amt": 0.34,
+    "buy": [
+     "00416A"
     ],
     "sell": [],
     "new": false,
@@ -6138,54 +6186,6 @@
     "sell": [],
     "new": true,
     "exit": false
-   },
-   {
-    "code": "1560",
-    "name": "中砂",
-    "lots": 34,
-    "amt": 0.19,
-    "buy": [
-     "00401A"
-    ],
-    "sell": [],
-    "new": true,
-    "exit": false
-   },
-   {
-    "code": "2357",
-    "name": "華碩",
-    "lots": 21,
-    "amt": 0.16,
-    "buy": [
-     "00995A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "3008",
-    "name": "大立光",
-    "lots": 4,
-    "amt": 0.15,
-    "buy": [
-     "00410A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "6285",
-    "name": "啟碁",
-    "lots": 46,
-    "amt": 0.13,
-    "buy": [
-     "00995A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
    }
   ],
   "decrease": [
@@ -6211,6 +6211,20 @@
     "sell": [
      "00403A",
      "00981A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6510",
+    "name": "精測",
+    "lots": -220,
+    "amt": -3.69,
+    "buy": [],
+    "sell": [
+     "00416A",
+     "00982A",
+     "00995A"
     ],
     "new": false,
     "exit": true
@@ -6242,19 +6256,6 @@
     "exit": true
    },
    {
-    "code": "6510",
-    "name": "精測",
-    "lots": -104,
-    "amt": -1.74,
-    "buy": [],
-    "sell": [
-     "00982A",
-     "00995A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
     "code": "3037",
     "name": "欣興",
     "lots": -248,
@@ -6265,6 +6266,31 @@
     ],
     "new": false,
     "exit": false
+   },
+   {
+    "code": "6187",
+    "name": "萬潤",
+    "lots": -211,
+    "amt": -1.29,
+    "buy": [],
+    "sell": [
+     "00407A",
+     "00416A"
+    ],
+    "new": false,
+    "exit": false
+   },
+   {
+    "code": "6515",
+    "name": "穎崴",
+    "lots": -44,
+    "amt": -1.16,
+    "buy": [],
+    "sell": [
+     "00416A"
+    ],
+    "new": false,
+    "exit": true
    },
    {
     "code": "8046",
@@ -6280,16 +6306,18 @@
     "exit": false
    },
    {
-    "code": "6187",
-    "name": "萬潤",
-    "lots": -152,
-    "amt": -0.93,
-    "buy": [],
+    "code": "3008",
+    "name": "大立光",
+    "lots": -21,
+    "amt": -0.81,
+    "buy": [
+     "00410A"
+    ],
     "sell": [
-     "00407A"
+     "00416A"
     ],
     "new": false,
-    "exit": false
+    "exit": true
    },
    {
     "code": "2383",
@@ -6302,6 +6330,18 @@
     ],
     "new": false,
     "exit": false
+   },
+   {
+    "code": "1815",
+    "name": "富喬",
+    "lots": -580,
+    "amt": -0.5,
+    "buy": [],
+    "sell": [
+     "00987A"
+    ],
+    "new": false,
+    "exit": true
    },
    {
     "code": "8358",
@@ -6338,43 +6378,6 @@
     ],
     "new": false,
     "exit": false
-   },
-   {
-    "code": "2886",
-    "name": "兆豐金",
-    "lots": -272,
-    "amt": -0.12,
-    "buy": [],
-    "sell": [
-     "00401A"
-    ],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "4958",
-    "name": "臻鼎-KY",
-    "lots": -46,
-    "amt": -0.12,
-    "buy": [],
-    "sell": [
-     "00401A",
-     "00981A"
-    ],
-    "new": false,
-    "exit": true
-   },
-   {
-    "code": "7795",
-    "name": "長廣",
-    "lots": -33,
-    "amt": -0.07,
-    "buy": [],
-    "sell": [
-     "00418A"
-    ],
-    "new": false,
-    "exit": false
    }
   ],
   "new": [
@@ -6397,6 +6400,42 @@
     "amt": 0.27,
     "buy": [
      "00403A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2379",
+    "name": "瑞昱",
+    "lots": 102,
+    "amt": 0.85,
+    "buy": [
+     "00416A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "3406",
+    "name": "玉晶光",
+    "lots": 100,
+    "amt": 0.65,
+    "buy": [
+     "00416A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
+    "code": "2395",
+    "name": "研華",
+    "lots": 67,
+    "amt": 0.54,
+    "buy": [
+     "00987A"
     ],
     "sell": [],
     "new": true,
@@ -6469,6 +6508,46 @@
     "exit": true
    },
    {
+    "code": "3008",
+    "name": "大立光",
+    "lots": -21,
+    "amt": -0.81,
+    "buy": [
+     "00410A"
+    ],
+    "sell": [
+     "00416A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6510",
+    "name": "精測",
+    "lots": -220,
+    "amt": -3.69,
+    "buy": [],
+    "sell": [
+     "00416A",
+     "00982A",
+     "00995A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
+    "code": "6515",
+    "name": "穎崴",
+    "lots": -44,
+    "amt": -1.16,
+    "buy": [],
+    "sell": [
+     "00416A"
+    ],
+    "new": false,
+    "exit": true
+   },
+   {
     "code": "8358",
     "name": "金居",
     "lots": -110,
@@ -6481,14 +6560,13 @@
     "exit": true
    },
    {
-    "code": "6510",
-    "name": "精測",
-    "lots": -104,
-    "amt": -1.74,
+    "code": "1815",
+    "name": "富喬",
+    "lots": -580,
+    "amt": -0.5,
     "buy": [],
     "sell": [
-     "00982A",
-     "00995A"
+     "00987A"
     ],
     "new": false,
     "exit": true
@@ -6714,7 +6792,7 @@
     "issuer": "富邦",
     "scale": 167.3,
     "data_date": "2026-12-24",
-    "status": "stale",
+    "status": "ok",
     "premium": 0.0,
     "events": []
    },
@@ -6797,9 +6875,52 @@
     "issuer": "台新",
     "scale": 57.4,
     "data_date": "2026-12-24",
-    "status": "stale",
+    "status": "ok",
     "premium": 0.28,
-    "events": []
+    "events": [
+     {
+      "code": "2379",
+      "name": "瑞昱",
+      "type": "ADD",
+      "lots": 102
+     },
+     {
+      "code": "6231",
+      "name": "系微",
+      "type": "INCREASE",
+      "lots": 121
+     },
+     {
+      "code": "6187",
+      "name": "萬潤",
+      "type": "DECREASE",
+      "lots": -59
+     },
+     {
+      "code": "3406",
+      "name": "玉晶光",
+      "type": "ADD",
+      "lots": 100
+     },
+     {
+      "code": "6510",
+      "name": "精測",
+      "type": "REMOVE",
+      "lots": -116
+     },
+     {
+      "code": "6515",
+      "name": "穎崴",
+      "type": "REMOVE",
+      "lots": -44
+     },
+     {
+      "code": "3008",
+      "name": "大立光",
+      "type": "REMOVE",
+      "lots": -25
+     }
+    ]
    },
    {
     "code": "00401A",
@@ -6956,9 +7077,22 @@
     "issuer": "台新",
     "scale": 15.7,
     "data_date": "2026-12-24",
-    "status": "stale",
+    "status": "ok",
     "premium": 0.09,
-    "events": []
+    "events": [
+     {
+      "code": "2395",
+      "name": "研華",
+      "type": "ADD",
+      "lots": 67
+     },
+     {
+      "code": "1815",
+      "name": "富喬",
+      "type": "REMOVE",
+      "lots": -580
+     }
+    ]
    },
    {
     "code": "00413A",
@@ -7159,6 +7293,10 @@
   {
    "level": "bull",
    "text": "主動式 ETF 共識加碼 華通(2313)：3 檔、+1,650 張"
+  },
+  {
+   "level": "bear",
+   "text": "主動式 ETF 共識減碼 精測(6510)：3 檔、-220 張"
   },
   {
    "level": "bear",
