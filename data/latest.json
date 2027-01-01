@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:45+08:00",
+ "generated_at": "2027-01-02T00:04+08:00",
  "tw_date": "2026-12-31",
  "config": {
   "history_days": 20,
@@ -1116,9 +1116,9 @@
   },
   "BTC-USD": {
    "date": "2027-01-01",
-   "close": 48869.2812,
-   "chg": -453.9062,
-   "pct": -0.92,
+   "close": 49022.2383,
+   "chg": -300.9492,
+   "pct": -0.61,
    "series": [
     59621.582,
     58867.9922,
@@ -1151,7 +1151,7 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    48869.2812
+    49022.2383
    ]
   }
  },
@@ -6115,25 +6115,26 @@
     "exit": false
    },
    {
+    "code": "6285",
+    "name": "啟碁",
+    "lots": 333,
+    "amt": 0.96,
+    "buy": [
+     "00408A",
+     "00416A",
+     "00994A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
+   {
     "code": "2313",
     "name": "華通",
     "lots": 500,
     "amt": 0.92,
     "buy": [
      "00991A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "6285",
-    "name": "啟碁",
-    "lots": 200,
-    "amt": 0.58,
-    "buy": [
-     "00408A",
-     "00994A"
     ],
     "sell": [],
     "new": false,
@@ -6204,6 +6205,18 @@
     "exit": false
    },
    {
+    "code": "6231",
+    "name": "系微",
+    "lots": 50,
+    "amt": 0.14,
+    "buy": [
+     "00416A"
+    ],
+    "sell": [],
+    "new": false,
+    "exit": false
+   },
+   {
     "code": "2301",
     "name": "光寶科",
     "lots": 45,
@@ -6219,18 +6232,6 @@
     "code": "2383",
     "name": "台光電",
     "lots": 1,
-    "amt": 0.03,
-    "buy": [
-     "00419A"
-    ],
-    "sell": [],
-    "new": false,
-    "exit": false
-   },
-   {
-    "code": "6805",
-    "name": "富世達",
-    "lots": 2,
     "amt": 0.03,
     "buy": [
      "00419A"
@@ -6333,6 +6334,20 @@
    }
   ],
   "new": [
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "lots": 333,
+    "amt": 0.96,
+    "buy": [
+     "00408A",
+     "00416A",
+     "00994A"
+    ],
+    "sell": [],
+    "new": true,
+    "exit": false
+   },
    {
     "code": "3189",
     "name": "景碩",
@@ -6656,9 +6671,22 @@
     "issuer": "台新",
     "scale": 59.1,
     "data_date": "2026-12-31",
-    "status": "stale",
+    "status": "ok",
     "premium": -0.55,
-    "events": []
+    "events": [
+     {
+      "code": "6231",
+      "name": "系微",
+      "type": "INCREASE",
+      "lots": 50
+     },
+     {
+      "code": "6285",
+      "name": "啟碁",
+      "type": "ADD",
+      "lots": 133
+     }
+    ]
    },
    {
     "code": "00401A",
@@ -6771,7 +6799,7 @@
     "issuer": "台新",
     "scale": 17.0,
     "data_date": "2026-12-31",
-    "status": "stale",
+    "status": "ok",
     "premium": -0.55,
     "events": []
    },
@@ -7055,6 +7083,10 @@
   {
    "level": "bull",
    "text": "主動式 ETF 共識加碼 欣興(3037)：2 檔、+1,350 張"
+  },
+  {
+   "level": "bull",
+   "text": "主動式 ETF 共識加碼 啟碁(6285)：3 檔、+333 張"
   },
   {
    "level": "bear",
